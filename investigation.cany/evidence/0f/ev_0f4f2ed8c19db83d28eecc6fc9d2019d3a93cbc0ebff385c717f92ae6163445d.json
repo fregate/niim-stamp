@@ -1,0 +1,86 @@
+{
+  "id": "ev_0f4f2ed8c19db83d28eecc6fc9d2019d3a93cbc0ebff385c717f92ae6163445d",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "35145ee9a5e73e2e9498e101a9699474de9f93896942bab2c414050c38cf646d",
+    "name": "libjcPrinterSdk.dylib"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "regex",
+    "offset": 0,
+    "pattern": "initUSBPrinterConnect|SerialPortCommunication.cpp|jcUSBSetConnect|findUSBDevice|tty.usb|usbmodem"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x1ff7e8",
+        "reference_count": 2,
+        "references": [
+          {
+            "from": "0x15e478",
+            "function": "__ZN12cPrinter_Old15jcUSBSetConnectEv"
+          },
+          {
+            "from": "0x15e68c",
+            "function": "__ZN12cPrinter_Old15jcUSBSetConnectEv"
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "jcUSBSetConnect"
+      },
+      {
+        "address": "0x1ff8ce",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x16147c",
+            "function": "__ZN12cPrinter_Old13findUSBDeviceERNSt3__16vectorI15InnerUSBPrinterNS0_9allocatorIS2_EEEE"
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "enter findUSBDevice"
+      },
+      {
+        "address": "0x20078d",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x1c8300",
+            "function": "__ZN23SerialPortCommunicationD2Ev"
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "/Users/niimbot/Desktop/pcSdk2026/pc-sdk/sdk_pc/unit/deviceCommunication/SerialPortCommunication.cpp"
+      }
+    ],
+    "total": 3
+  },
+  "summary": "3 strings match \"initUSBPrinterConnect|SerialPortCommunication.cpp|jcUSBSetConnect|findUSBDevice|tty.usb|usbmodem\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [],
+  "links": []
+}

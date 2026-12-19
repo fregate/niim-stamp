@@ -1,0 +1,79 @@
+{
+  "id": "ev_4d322452633ceca0a884fac2df1dd4e5a6993c4434351aca7f5d0df6091c558d",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "582ca5c795950fdf980eb849c4556c8c29033221731bf85b3cda44cedff01c0f",
+    "name": "NIIMBOT"
+  },
+  "operation": "native_functions_list",
+  "params": {
+    "limit": 3,
+    "offset": 0
+  },
+  "result": {
+    "functions": [
+      {
+        "address": "0x100000000",
+        "blocks": 0,
+        "found_by": "symbol",
+        "instructions": 0,
+        "name": "__mh_execute_header",
+        "name_source": "symbol",
+        "size": 0,
+        "thunk_of": null
+      },
+      {
+        "address": "0x10001a3b8",
+        "blocks": 3,
+        "found_by": "call",
+        "instructions": 61,
+        "name": "sub_10001a3b8",
+        "name_source": "generated",
+        "size": 244,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100025f18",
+        "blocks": 2,
+        "found_by": "call",
+        "instructions": 12,
+        "name": "sub_100025f18",
+        "name_source": "generated",
+        "size": 48,
+        "thunk_of": null
+      }
+    ],
+    "total": 1373
+  },
+  "summary": "1373 functions (showing 3).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "indirect_jumps_unresolved",
+      "message": "149 indirect jumps could not be resolved; code they reach may be missing"
+    },
+    {
+      "code": "stripped_binary",
+      "message": "no local symbols: most function names are generated (sub_…)"
+    },
+    {
+      "code": "static_analysis_only",
+      "message": "functions reached only through computed pointers or at run time may be missing; absence is not proof"
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 3,
+    "total": 1373,
+    "next_offset": 3
+  },
+  "locations": [],
+  "links": []
+}

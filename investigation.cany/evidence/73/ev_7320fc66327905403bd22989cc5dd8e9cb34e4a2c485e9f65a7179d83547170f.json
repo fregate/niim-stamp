@@ -1,0 +1,1390 @@
+{
+  "id": "ev_7320fc66327905403bd22989cc5dd8e9cb34e4a2c485e9f65a7179d83547170f",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "35145ee9a5e73e2e9498e101a9699474de9f93896942bab2c414050c38cf646d",
+    "name": "libjcPrinterSdk.dylib"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "regex",
+    "offset": 0,
+    "pattern": "characteristic|peripheral|FFF[0-9]|ff0[0-9]|49535343|packageCommand|jcSetPage"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x1fb43d",
+        "reference_count": 13,
+        "references": [
+          {
+            "from": "0x291a8",
+            "function": "__ZN6cB21V218jcSetPageHighWidthEii"
+          },
+          {
+            "from": "0x2dde8",
+            "function": "__ZN6cB32V218jcSetPageHighWidthEii"
+          },
+          {
+            "from": "0x3bbc4",
+            "function": "__ZN5cP1V218jcSetPageHighWidthEii"
+          },
+          {
+            "from": "0x4ec1c",
+            "function": "__ZN14Cb21C2BPrinter13jcSetPageHighEi"
+          },
+          {
+            "from": "0x4f4cc",
+            "function": "__ZN14Cb21C2BPrinter18jcSetPageHighWidthEii"
+          },
+          {
+            "from": "0x67954",
+            "function": "__ZN11Cb21Printer13jcSetPageHighEi"
+          },
+          {
+            "from": "0x7dc70",
+            "function": "__ZN11Cb32Printer13jcSetPageHighEi"
+          },
+          {
+            "from": "0x7e49c",
+            "function": "__ZN11Cb32Printer18jcSetPageHighWidthEii"
+          },
+          {
+            "from": "0x9b17c",
+            "function": "__ZN10cPrinterV213jcSetPageHighEi"
+          },
+          {
+            "from": "0x168f6c",
+            "function": "__ZN10CjcPrinter13jcSetPageHighEi"
+          },
+          {
+            "from": "0x181580",
+            "function": "__ZN10Cp1Printer13jcSetPageHighEi"
+          },
+          {
+            "from": "0x19919c",
+            "function": "__ZN11CP1SPrinter13jcSetPageHighEi"
+          },
+          {
+            "from": "0x199a3c",
+            "function": "__ZN11CP1SPrinter18jcSetPageHighWidthEii"
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "error:jcSetPageHigh printer error!"
+      },
+      {
+        "address": "0x1fb816",
+        "reference_count": 13,
+        "references": [
+          {
+            "from": "0x2f450",
+            "function": "__ZN6cB32V214jcSetPagePrintEv"
+          },
+          {
+            "from": "0x4e428",
+            "function": "__ZN14Cb21C2BPrinter14jcSetPagePrintEv"
+          },
+          {
+            "from": "0x67228",
+            "function": "__ZN11Cb21Printer14jcSetPagePrintEv"
+          },
+          {
+            "from": "0x7d61c",
+            "function": "__ZN11Cb32Printer14jcSetPagePrintEv"
+          },
+          {
+            "from": "0x9aa20",
+            "function": "__ZN10cPrinterV214jcSetPagePrintEv"
+          },
+          {
+            "from": "0xb5e58",
+            "function": "__ZN10cPrinterV314jcSetPagePrintEv"
+          },
+          {
+            "from": "0xb6f6c",
+            "function": "__ZN10cPrinterV313jcSetPageInfoEiiiib"
+          },
+          {
+            "from": "0xd2c9c",
+            "function": "__ZN10cPrinterV414jcSetPagePrintEv"
+          },
+          {
+            "from": "0xd3d30",
+            "function": "__ZN10cPrinterV413jcSetPageInfoEiiiib"
+          },
+          {
+            "from": "0xecc7c",
+            "function": "__ZN10cPrinterV514jcSetPagePrintEv"
+          },
+          {
+            "from": "0x168630",
+            "function": "__ZN10CjcPrinter14jcSetPagePrintEv"
+          },
+          {
+            "from": "0x180d9c",
+            "function": "__ZN10Cp1Printer14jcSetPagePrintEv"
+          },
+          {
+            "from": "0x1989b8",
+            "function": "__ZN11CP1SPrinter14jcSetPagePrintEv"
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "error:jcSetPagePrint printer error!"
+      },
+      {
+        "address": "0x1fb926",
+        "reference_count": 36,
+        "references": [
+          {
+            "from": "0x305d8",
+            "function": "__ZN6cB32V217jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x305dc",
+            "function": "__ZN6cB32V217jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x3f0a8",
+            "function": "__ZN5cP1V217jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x3f0ac",
+            "function": "__ZN5cP1V217jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x3f188",
+            "function": "__ZN5cP1V217jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x3f18c",
+            "function": "__ZN5cP1V217jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x5eae4",
+            "function": "__ZN14Cb21C2BPrinter17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x5eae8",
+            "function": "__ZN14Cb21C2BPrinter17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x76070",
+            "function": "__ZN11Cb21Printer17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x76074",
+            "function": "__ZN11Cb21Printer17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x8c838",
+            "function": "__ZN11Cb32Printer17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x8c83c",
+            "function": "__ZN11Cb32Printer17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0xaaf4c",
+            "function": "__ZN10cPrinterV217jcSetPageTerminalEv"
+          },
+          {
+            "from": "0xaaf50",
+            "function": "__ZN10cPrinterV217jcSetPageTerminalEv"
+          },
+          {
+            "from": "0xc4bf8",
+            "function": "__ZN10cPrinterV317jcSetPageTerminalEv"
+          },
+          {
+            "from": "0xc4bfc",
+            "function": "__ZN10cPrinterV317jcSetPageTerminalEv"
+          },
+          {
+            "from": "0xc4d08",
+            "function": "__ZN10cPrinterV317jcSetPageTerminalEv"
+          },
+          {
+            "from": "0xc4d0c",
+            "function": "__ZN10cPrinterV317jcSetPageTerminalEv"
+          },
+          {
+            "from": "0xdf134",
+            "function": "__ZN10cPrinterV417jcSetPageTerminalEv"
+          },
+          {
+            "from": "0xdf138",
+            "function": "__ZN10cPrinterV417jcSetPageTerminalEv"
+          },
+          {
+            "from": "0xfa7e8",
+            "function": "__ZN10cPrinterV517jcSetPageTerminalEv"
+          },
+          {
+            "from": "0xfa7ec",
+            "function": "__ZN10cPrinterV517jcSetPageTerminalEv"
+          },
+          {
+            "from": "0xfa8f8",
+            "function": "__ZN10cPrinterV517jcSetPageTerminalEv"
+          },
+          {
+            "from": "0xfa8fc",
+            "function": "__ZN10cPrinterV517jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x11bc10",
+            "function": "__ZN10cPrinterV617jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x11bc14",
+            "function": "__ZN10cPrinterV617jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x11bd20",
+            "function": "__ZN10cPrinterV617jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x11bd24",
+            "function": "__ZN10cPrinterV617jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x178530",
+            "function": "__ZN10CjcPrinter17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x178534",
+            "function": "__ZN10CjcPrinter17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x178640",
+            "function": "__ZN10CjcPrinter17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x178644",
+            "function": "__ZN10CjcPrinter17jcSetPageTerminalEv"
+          }
+        ],
+        "references_capped": true,
+        "section": "__cstring",
+        "text": "jcSetPageT"
+      },
+      {
+        "address": "0x1fb941",
+        "reference_count": 8,
+        "references": [
+          {
+            "from": "0x30650",
+            "function": "__ZN6cB32V217jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x8c8b0",
+            "function": "__ZN11Cb32Printer17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0xaafc4",
+            "function": "__ZN10cPrinterV217jcSetPageTerminalEv"
+          },
+          {
+            "from": "0xc4c70",
+            "function": "__ZN10cPrinterV317jcSetPageTerminalEv"
+          },
+          {
+            "from": "0xdf1ac",
+            "function": "__ZN10cPrinterV417jcSetPageTerminalEv"
+          },
+          {
+            "from": "0xfa860",
+            "function": "__ZN10cPrinterV517jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x11bc88",
+            "function": "__ZN10cPrinterV617jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x1785a8",
+            "function": "__ZN10CjcPrinter17jcSetPageTerminalEv"
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "jcSetPageTerminal printer timeout!"
+      },
+      {
+        "address": "0x1fc1a6",
+        "reference_count": 5,
+        "references": [
+          {
+            "from": "0x3f0f8",
+            "function": "__ZN5cP1V217jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x5eb34",
+            "function": "__ZN14Cb21C2BPrinter17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x760c0",
+            "function": "__ZN11Cb21Printer17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x18f180",
+            "function": "__ZN10Cp1Printer17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x1a91a4",
+            "function": "__ZN11CP1SPrinter17jcSetPageTerminalEv"
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "error:jcSetPageTerminal printer error!"
+      },
+      {
+        "address": "0x1fc3c5",
+        "reference_count": 2,
+        "references": [
+          {
+            "from": "0x445e0",
+            "function": "__ZN5cP1V29commitJobE14CommitJobParam"
+          },
+          {
+            "from": "0x1b050c",
+            "function": "__ZN11CP1SPrinter9commitJobE14CommitJobParam"
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "CP1SPrinter::jcSetPagePrint"
+      },
+      {
+        "address": "0x1fc401",
+        "reference_count": 2,
+        "references": [
+          {
+            "from": "0x4468c",
+            "function": "__ZN5cP1V29commitJobE14CommitJobParam"
+          },
+          {
+            "from": "0x1b05b0",
+            "function": "__ZN11CP1SPrinter9commitJobE14CommitJobParam"
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "CP1SPrinter::jcSetPageHighWidth"
+      },
+      {
+        "address": "0x1fc45f",
+        "reference_count": 2,
+        "references": [
+          {
+            "from": "0x44bec",
+            "function": "__ZN5cP1V29commitJobE14CommitJobParam"
+          },
+          {
+            "from": "0x1b0994",
+            "function": "__ZN11CP1SPrinter9commitJobE14CommitJobParam"
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "CP1SPrinter::jcSetPageTerminal"
+      },
+      {
+        "address": "0x1fc89c",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x4b904",
+            "function": "__ZN5cP1V313jcSetPageInfoEiiiib"
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "jcSetPageInfo"
+      },
+      {
+        "address": "0x1fd3e5",
+        "reference_count": 12,
+        "references": [
+          {
+            "from": "0x5ebc4",
+            "function": "__ZN14Cb21C2BPrinter17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x5ebc8",
+            "function": "__ZN14Cb21C2BPrinter17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x76150",
+            "function": "__ZN11Cb21Printer17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x76154",
+            "function": "__ZN11Cb21Printer17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x8c948",
+            "function": "__ZN11Cb32Printer17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x8c94c",
+            "function": "__ZN11Cb32Printer17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0xdf244",
+            "function": "__ZN10cPrinterV417jcSetPageTerminalEv"
+          },
+          {
+            "from": "0xdf248",
+            "function": "__ZN10cPrinterV417jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x18f210",
+            "function": "__ZN10Cp1Printer17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x18f214",
+            "function": "__ZN10Cp1Printer17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x1a9234",
+            "function": "__ZN11CP1SPrinter17jcSetPageTerminalEv"
+          },
+          {
+            "from": "0x1a9238",
+            "function": "__ZN11CP1SPrinter17jcSetPageTerminalEv"
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "jcSetPageTerm"
+      },
+      {
+        "address": "0x1fdbaf",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x9ba20",
+            "function": "__ZN10cPrinterV218jcSetPageHighWidthEii"
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "error:jcSetPageHighWidth printer error!"
+      },
+      {
+        "address": "0x1fdf6b",
+        "reference_count": 12,
+        "references": [
+          {
+            "from": "0xb6908",
+            "function": "__ZN10cPrinterV313jcSetPageInfoEiiiib"
+          },
+          {
+            "from": "0xb6910",
+            "function": "__ZN10cPrinterV313jcSetPageInfoEiiiib"
+          },
+          {
+            "from": "0xb6dc8",
+            "function": "__ZN10cPrinterV313jcSetPageInfoEiiiib"
+          },
+          {
+            "from": "0xb6dd0",
+            "function": "__ZN10cPrinterV313jcSetPageInfoEiiiib"
+          },
+          {
+            "from": "0xd36cc",
+            "function": "__ZN10cPrinterV413jcSetPageInfoEiiiib"
+          },
+          {
+            "from": "0xd36d4",
+            "function": "__ZN10cPrinterV413jcSetPageInfoEiiiib"
+          },
+          {
+            "from": "0xd3b8c",
+            "function": "__ZN10cPrinterV413jcSetPageInfoEiiiib"
+          },
+          {
+            "from": "0xd3b94",
+            "function": "__ZN10cPrinterV413jcSetPageInfoEiiiib"
+          },
+          {
+            "from": "0xed5f0",
+            "function": "__ZN10cPrinterV513jcSetPageInfoEiiiib"
+          },
+          {
+            "from": "0xed5f8",
+            "function": "__ZN10cPrinterV513jcSetPageInfoEiiiib"
+          },
+          {
+            "from": "0x10eeac",
+            "function": "__ZN10cPrinterV613jcSetPageInfoEiiiiiii"
+          },
+          {
+            "from": "0x10eeb4",
+            "function": "__ZN10cPrinterV613jcSetPageInfoEiiiiiii"
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "jcSetPageInfo fail!"
+      },
+      {
+        "address": "0x1fe5d5",
+        "reference_count": 4,
+        "references": [
+          {
+            "from": "0xed50c",
+            "function": "__ZN10cPrinterV513jcSetPageInfoEiiiib"
+          },
+          {
+            "from": "0xed510",
+            "function": "__ZN10cPrinterV513jcSetPageInfoEiiiib"
+          },
+          {
+            "from": "0x10ee50",
+            "function": "__ZN10cPrinterV613jcSetPageInfoEiiiiiii"
+          },
+          {
+            "from": "0x10ee54",
+            "function": "__ZN10cPrinterV613jcSetPageInfoEiiiiiii"
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "jcSetPageInfo "
+      },
+      {
+        "address": "0x1fe85f",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x10e20c",
+            "function": "__ZN10cPrinterV614jcSetPagePrintEv"
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "jcSetPagePrint"
+      },
+      {
+        "address": "0x200b5f",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x216b98",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "49535343-FE7D-4AE5-8FA9-9FAFD205E455"
+      },
+      {
+        "address": "0x200bae",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x216bf8",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "49535343-8841-43F4-A8D4-ECBE34729BB3"
+      },
+      {
+        "address": "0x201ba6",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x219dc8",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_classname",
+        "text": "CBPeripheralDelegate"
+      },
+      {
+        "address": "0x201c24",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x218818",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "T@\"CBPeripheral\",&,N,V_connectPeripheral"
+      },
+      {
+        "address": "0x201e4c",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x218808",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "T@\"CBCharacteristic\",&,N,V_connectCharacteristic"
+      },
+      {
+        "address": "0x201ede",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x219328",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "characteristics"
+      },
+      {
+        "address": "0x201f88",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x219830",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "peripheral:didDiscoverServices:"
+      },
+      {
+        "address": "0x2020fe",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x218630",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "_connectCharacteristic"
+      },
+      {
+        "address": "0x202126",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x218650",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "_connectPeripheral"
+      },
+      {
+        "address": "0x20233a",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x219310",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "cancelPeripheralConnection:"
+      },
+      {
+        "address": "0x2023c7",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x219970",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "centralManager:connectionEventDidOccur:forPeripheral:"
+      },
+      {
+        "address": "0x2023fd",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x219818",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "centralManager:didConnectPeripheral:"
+      },
+      {
+        "address": "0x202422",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x219828",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "centralManager:didDisconnectPeripheral:error:"
+      },
+      {
+        "address": "0x202450",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x219968",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "centralManager:didDisconnectPeripheral:timestamp:isReconnecting:error:"
+      },
+      {
+        "address": "0x202497",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x219810",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "centralManager:didDiscoverPeripheral:advertisementData:RSSI:"
+      },
+      {
+        "address": "0x2024d4",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x219820",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "centralManager:didFailToConnectPeripheral:error:"
+      },
+      {
+        "address": "0x202505",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x219978",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "centralManager:didUpdateANCSAuthorizationForPeripheral:"
+      },
+      {
+        "address": "0x202606",
+        "reference_count": 2,
+        "references": [
+          {
+            "from": "0x218800",
+            "function": null
+          },
+          {
+            "from": "0x219850",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "connectCharacteristic"
+      },
+      {
+        "address": "0x20261c",
+        "reference_count": 2,
+        "references": [
+          {
+            "from": "0x218810",
+            "function": null
+          },
+          {
+            "from": "0x219378",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "connectPeripheral"
+      },
+      {
+        "address": "0x20262e",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x219380",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "connectPeripheral:options:"
+      },
+      {
+        "address": "0x2027cf",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x2193f0",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "discoverCharacteristics:forService:"
+      },
+      {
+        "address": "0x202bc4",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x219838",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "peripheral:didDiscoverCharacteristicsForService:error:"
+      },
+      {
+        "address": "0x202bfb",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x2199b8",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "peripheral:didDiscoverDescriptorsForCharacteristic:error:"
+      },
+      {
+        "address": "0x202c35",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x2199a0",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "peripheral:didDiscoverIncludedServicesForService:error:"
+      },
+      {
+        "address": "0x202c6d",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x219988",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "peripheral:didModifyServices:"
+      },
+      {
+        "address": "0x202c8b",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x2199d8",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "peripheral:didOpenL2CAPChannel:error:"
+      },
+      {
+        "address": "0x202cb1",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x219998",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "peripheral:didReadRSSI:error:"
+      },
+      {
+        "address": "0x202ccf",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x2199b0",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "peripheral:didUpdateNotificationStateForCharacteristic:error:"
+      },
+      {
+        "address": "0x202d0d",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x219840",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "peripheral:didUpdateValueForCharacteristic:error:"
+      },
+      {
+        "address": "0x202d3f",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x2199c0",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "peripheral:didUpdateValueForDescriptor:error:"
+      },
+      {
+        "address": "0x202d6d",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x2199a8",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "peripheral:didWriteValueForCharacteristic:error:"
+      },
+      {
+        "address": "0x202d9e",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x2199c8",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "peripheral:didWriteValueForDescriptor:error:"
+      },
+      {
+        "address": "0x202dcb",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x219980",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "peripheralDidUpdateName:"
+      },
+      {
+        "address": "0x202de4",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x219990",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "peripheralDidUpdateRSSI:error:"
+      },
+      {
+        "address": "0x202e03",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x2199d0",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "peripheralIsReadyToSendWriteWithoutResponse:"
+      },
+      {
+        "address": "0x202ece",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x2195a8",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "readValueForCharacteristic:"
+      },
+      {
+        "address": "0x202f69",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x2195d0",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "retrievePeripheralsWithIdentifiers:"
+      },
+      {
+        "address": "0x202fb3",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x2195f0",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "scanForPeripheralsWithServices:options:"
+      },
+      {
+        "address": "0x203071",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x219638",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "setConnectCharacteristic:"
+      },
+      {
+        "address": "0x20309f",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x219648",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "setConnectPeripheral:"
+      },
+      {
+        "address": "0x20316d",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x219698",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "setNotifyValue:forCharacteristic:"
+      },
+      {
+        "address": "0x2033e3",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x2197a0",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "writeValue:forCharacteristic:type:"
+      },
+      {
+        "address": "0x203605",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x218450",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methtype",
+        "text": "v48@0:8@\"CBCentralManager\"16@\"CBPeripheral\"24@\"NSDictionary\"32@\"NSNumber\"40"
+      },
+      {
+        "address": "0x203651",
+        "reference_count": 2,
+        "references": [
+          {
+            "from": "0x218458",
+            "function": null
+          },
+          {
+            "from": "0x218480",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methtype",
+        "text": "v32@0:8@\"CBCentralManager\"16@\"CBPeripheral\"24"
+      },
+      {
+        "address": "0x20367f",
+        "reference_count": 2,
+        "references": [
+          {
+            "from": "0x218460",
+            "function": null
+          },
+          {
+            "from": "0x218468",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methtype",
+        "text": "v40@0:8@\"CBCentralManager\"16@\"CBPeripheral\"24@\"NSError\"32"
+      },
+      {
+        "address": "0x2036b9",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x218470",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methtype",
+        "text": "v52@0:8@\"CBCentralManager\"16@\"CBPeripheral\"24d32B40@\"NSError\"44"
+      },
+      {
+        "address": "0x2036f9",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x218478",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methtype",
+        "text": "v40@0:8@\"CBCentralManager\"16q24@\"CBPeripheral\"32"
+      },
+      {
+        "address": "0x20372a",
+        "reference_count": 2,
+        "references": [
+          {
+            "from": "0x2184a0",
+            "function": null
+          },
+          {
+            "from": "0x218508",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methtype",
+        "text": "v24@0:8@\"CBPeripheral\"16"
+      },
+      {
+        "address": "0x203743",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x2184a8",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methtype",
+        "text": "v32@0:8@\"CBPeripheral\"16@\"NSArray\"24"
+      },
+      {
+        "address": "0x203768",
+        "reference_count": 2,
+        "references": [
+          {
+            "from": "0x2184b0",
+            "function": null
+          },
+          {
+            "from": "0x2184c0",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methtype",
+        "text": "v32@0:8@\"CBPeripheral\"16@\"NSError\"24"
+      },
+      {
+        "address": "0x20378d",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x2184b8",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methtype",
+        "text": "v40@0:8@\"CBPeripheral\"16@\"NSNumber\"24@\"NSError\"32"
+      },
+      {
+        "address": "0x2037bf",
+        "reference_count": 2,
+        "references": [
+          {
+            "from": "0x2184c8",
+            "function": null
+          },
+          {
+            "from": "0x2184d0",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methtype",
+        "text": "v40@0:8@\"CBPeripheral\"16@\"CBService\"24@\"NSError\"32"
+      },
+      {
+        "address": "0x2037f2",
+        "reference_count": 4,
+        "references": [
+          {
+            "from": "0x2184d8",
+            "function": null
+          },
+          {
+            "from": "0x2184e0",
+            "function": null
+          },
+          {
+            "from": "0x2184e8",
+            "function": null
+          },
+          {
+            "from": "0x2184f0",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methtype",
+        "text": "v40@0:8@\"CBPeripheral\"16@\"CBCharacteristic\"24@\"NSError\"32"
+      },
+      {
+        "address": "0x20382c",
+        "reference_count": 2,
+        "references": [
+          {
+            "from": "0x2184f8",
+            "function": null
+          },
+          {
+            "from": "0x218500",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methtype",
+        "text": "v40@0:8@\"CBPeripheral\"16@\"CBDescriptor\"24@\"NSError\"32"
+      },
+      {
+        "address": "0x203862",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x218510",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methtype",
+        "text": "v40@0:8@\"CBPeripheral\"16@\"CBL2CAPChannel\"24@\"NSError\"32"
+      },
+      {
+        "address": "0x2038e5",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x218638",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methtype",
+        "text": "@\"CBCharacteristic\""
+      },
+      {
+        "address": "0x2038f9",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x218658",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__objc_methtype",
+        "text": "@\"CBPeripheral\""
+      }
+    ],
+    "total": 71
+  },
+  "summary": "71 strings match \"characteristic|peripheral|FFF[0-9]|ff0[0-9]|49535343|packageCommand|jcSetPage\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    },
+    {
+      "code": "references_capped",
+      "message": "Only the first 32 references are listed per string; reference_count is complete within this analysis, which can miss references made at run time."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 71,
+    "total": 71
+  },
+  "locations": [],
+  "links": []
+}

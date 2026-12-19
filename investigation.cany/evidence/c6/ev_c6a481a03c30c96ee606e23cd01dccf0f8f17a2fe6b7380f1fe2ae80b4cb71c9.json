@@ -1,0 +1,76 @@
+{
+  "id": "ev_c6a481a03c30c96ee606e23cd01dccf0f8f17a2fe6b7380f1fe2ae80b4cb71c9",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "35145ee9a5e73e2e9498e101a9699474de9f93896942bab2c414050c38cf646d",
+    "name": "libjcPrinterSdk.dylib"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x1be0a0"
+  },
+  "result": {
+    "calls": [],
+    "deep_engine_unavailable": {
+      "engine": "ghidra",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: this Ghidra has no decompiler program for this computer, which its public downloads leave out on macOS. Build it once by running `./gradlew buildNatives` in /Users/a/Library/Application Support/craft-anything/engines/ghidra/ghidra_12.2_PUBLIC/support/gradle).",
+      "reason": "open_failed",
+      "requested": true
+    },
+    "engine": "clean-room lifter (Deep mode fallback: Ghidra couldn't open this program)",
+    "entry": "0x1be0a0",
+    "function": "__Z14getXorCheckSumNSt3__16vectorIhNS_9allocatorIhEEEE",
+    "gotos": 3,
+    "inline_asm": 12,
+    "pseudo_code": "int32_t __Z14getXorCheckSumNSt3__16vectorIhNS_9allocatorIhEEEE(int64_t x0)\n{\n    x10 = *(void*)(x0)[0]; x8 = *(void*)(x0)[1];\n    if (x10 == x8) {\n        w13 = 0;\n        w0 = w13 & 0xff;\n        return w0;\n    } else {\n        x9 = x8 - x10;\n        if (x9 >= 8 /* unsigned */) {\n            if (x9 >= 0x40 /* unsigned */) {\n                x11 = x9 & -0x40;\n                x12 = x10 + 0x20;\n                __asm(\"movi v0.2d, #0x0\");\n                x13 = x11;\n                __asm(\"movi v1.2d, #0x0\");\n                __asm(\"movi v2.2d, #0x0\");\n                __asm(\"movi v3.2d, #0x0\");\n                while (true) {\n                    0 = *(void*)(x12 - 0x20)[0]; 0 = *(void*)(x12 - 0x20)[1];\n                    0 = *(void*)(x12)[0]; 0 = *(void*)(x12)[1];\n                    0 ^= 0;\n                    0 ^= 0;\n                    0 ^= 0;\n                    0 ^= 0;\n                    x13 -= 0x40;\n                    if (x13 == 0) break;\n                }\n                0 ^= 0;\n                __asm(\"eor3 v0.16b, v2.16b, v0.16b, v3.16b\");\n                __asm(\"ext v1.16b, v0.16b, v0.16b, #0x8\");\n                0 ^= 0;\n                __asm(\"fmov x12, d0\");\n                x12 ^= ((uint64_t)x12 >> 32);\n                x12 ^= ((uint64_t)x12 >> 16);\n                __asm(\"lsr x13, x12, #0x8\");\n                w13 = w12 ^ w13;\n                if (x9 != x11) {\n                    if ((x9 & 0x38) == 0) {\n                        x12 = x10 + x11;\n                        while (true) {\nlabel_1be1a4:\n                            w9 = *(uint8_t*)(x12);\n                            w13 = w9 ^ w13;\n                            if (x12 == x8) break;\n                        }\n                    } else {\nlabel_1be154:\n                        x14 = x9 & -8;\n                        x12 = x10 + x14;\n                        __asm(\"movi v0.2d, #0x0\");\n                        __asm(\"mov v0.b[0], w13\");\n                        x10 += x11;\n                        x11 -= x14;\n                        while (true) {\n                            0 = *(void*)(x10);\n                            0 ^= 0;\n                            x11 += 8;\n                            if (x11 == 0) break;\n                        }\n                        __asm(\"fmov x10, d0\");\n                        x10 ^= ((uint64_t)x10 >> 32);\n                        x10 ^= ((uint64_t)x10 >> 16);\n                        __asm(\"lsr x11, x10, #0x8\");\n                        w13 = w10 ^ w11;\n                        if (x9 != x14) {\n                            goto label_1be1a4;\n                        }\n                    }\n                }\n            } else {\n                w13 = 0;\n                x11 = 0;\n                goto label_1be154;\n            }\n        } else {\n            w13 = 0;\n            x12 = x10;\n            goto label_1be1a4;\n        }\n        w0 = w13 & 0xff;\n        return w0;\n    }\n}\n",
+    "signature": "int32_t __Z14getXorCheckSumNSt3__16vectorIhNS_9allocatorIhEEEE(int64_t x0)",
+    "strings": [],
+    "structured": false
+  },
+  "summary": "Pseudo-C for __Z14getXorCheckSumNSt3__16vectorIhNS_9allocatorIhEEEE (84 lines, partly unstructured). Deep mode was on but Ghidra wasn't used (Ghidra couldn't open this program), so this is the built-in decompiler's answer.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "register_level",
+      "message": "variables are machine registers and stack slots; types are not recovered"
+    },
+    {
+      "code": "calling_convention_assumed",
+      "message": "call arguments follow the usual arm64 convention and may be wrong for unusual functions"
+    },
+    {
+      "code": "conditions_from_flags",
+      "message": "branch conditions are rebuilt from the last compare and may be approximate"
+    },
+    {
+      "code": "unstructured_flow",
+      "message": "3 gotos remain where the control flow isn't a simple if/loop"
+    },
+    {
+      "code": "inline_asm",
+      "message": "12 instructions have no C rule and are shown as __asm(...)"
+    },
+    {
+      "code": "deep_engine_unavailable",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: this Ghidra has no decompiler program for this computer, which its public downloads leave out on macOS. Build it once by running `./gradlew buildNatives` in /Users/a/Library/Application Support/craft-anything/engines/ghidra/ghidra_12.2_PUBLIC/support/gradle). So this came from the built-in decompiler, which is less exact."
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x1be0a0"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

@@ -1,0 +1,53 @@
+{
+  "id": "ev_4b89f4ac775d8806606fe0581115546e1c2a725b70b7e458ebe3f227ce796678",
+  "subject": {
+    "kind": "text",
+    "sha256": "bcc921a29d7ff51745fe8a69fb3c3e191d3b1a12d9099615d7f4d316f29abb88",
+    "name": "document.wflow"
+  },
+  "operation": "core_text_read",
+  "params": {
+    "limit": 110,
+    "offset": 0,
+    "path": "/Users/a/workspace/self/nimbot/app/Оттиск — печать из буфера.workflow/Contents/document.wflow"
+  },
+  "result": {
+    "cut_lines": [],
+    "encoding": "utf8",
+    "file_size": 2887,
+    "lines": 102,
+    "more": false,
+    "offset": 0,
+    "path": "/Users/a/workspace/self/nimbot/app/Оттиск — печать из буфера.workflow/Contents/document.wflow",
+    "replaced_sequences": 0,
+    "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE plist PUBLIC \"-//Apple//DTD PLIST 1.0//EN\" \"http://www.apple.com/DTDs/PropertyList-1.0.dtd\">\n<plist version=\"1.0\">\n<dict>\n\t<key>AMApplicationVersion</key>\n\t<string>2.10</string>\n\t<key>AMDocumentType</key>\n\t<string>com.apple.Automator.workflow</string>\n\t<key>AMDocumentVersion</key>\n\t<string>2</string>\n\t<key>actions</key>\n\t<array>\n\t\t<dict>\n\t\t\t<key>action</key>\n\t\t\t<dict>\n\t\t\t\t<key>AMAccepts</key>\n\t\t\t\t<dict>\n\t\t\t\t\t<key>Container</key>\n\t\t\t\t\t<string>List</string>\n\t\t\t\t\t<key>Optional</key>\n\t\t\t\t\t<true/>\n\t\t\t\t\t<key>Types</key>\n\t\t\t\t\t<array>\n\t\t\t\t\t\t<string>com.apple.cocoa.string</string>\n\t\t\t\t\t</array>\n\t\t\t\t</dict>\n\t\t\t\t<key>AMApplication</key>\n\t\t\t\t<string>Automator</string>\n\t\t\t\t<key>AMCategory</key>\n\t\t\t\t<string>AMCategoryUtilities</string>\n\t\t\t\t<key>AMIconName</key>\n\t\t\t\t<string>Terminal</string>\n\t\t\t\t<key>AMName</key>\n\t\t\t\t<string>Run Shell Script</string>\n\t\t\t\t<key>AMProvides</key>\n\t\t\t\t<dict>\n\t\t\t\t\t<key>Container</key>\n\t\t\t\t\t<string>List</string>\n\t\t\t\t\t<key>Types</key>\n\t\t\t\t\t<array>\n\t\t\t\t\t\t<string>com.apple.cocoa.string</string>\n\t\t\t\t\t</array>\n\t\t\t\t</dict>\n\t\t\t\t<key>ActionBundlePath</key>\n\t\t\t\t<string>/System/Library/Automator/Run Shell Script.action</string>\n\t\t\t\t<key>ActionName</key>\n\t\t\t\t<string>Run Shell Script</string>\n\t\t\t\t<key>ActionParameters</key>\n\t\t\t\t<dict>\n\t\t\t\t\t<key>COMMAND_STRING</key>\n\t\t\t\t\t<string>/usr/bin/open -n '/Users/a/workspace/self/nimbot/app/Оттиск.app' --args --paste</string>\n\t\t\t\t\t<key>CheckedForUserDefaultShell</key>\n\t\t\t\t\t<true/>\n\t\t\t\t\t<key>inputMethod</key>\n\t\t\t\t\t<integer>0</integer>\n\t\t\t\t\t<key>shell</key>\n\t\t\t\t\t<string>/bin/sh</string>\n\t\t\t\t\t<key>source</key>\n\t\t\t\t\t<string></string>\n\t\t\t\t</dict>\n\t\t\t\t<key>BundleIdentifier</key>\n\t\t\t\t<string>com.apple.RunShellScript</string>\n\t\t\t\t<key>CFBundleIdentifier</key>\n\t\t\t\t<string>com.apple.RunShellScript</string>\n\t\t\t\t<key>CFBundleVersion</key>\n\t\t\t\t<string>2.0.3</string>\n\t\t\t\t<key>ClassName</key>\n\t\t\t\t<string>RunShellScriptAction</string>\n\t\t\t\t<key>InputUUID</key>\n\t\t\t\t<string>9CF64B05-013E-489C-B07A-060E6753F7F1</string>\n\t\t\t\t<key>OutputUUID</key>\n\t\t\t\t<string>92DEDCB9-22F7-4CA4-9450-A00E1B615754</string>\n\t\t\t\t<key>UUID</key>\n\t\t\t\t<string>5B2BED07-C316-4664-92B5-BF845A1AC52F</string>\n\t\t\t\t<key>isViewVisible</key>\n\t\t\t\t<true/>\n\t\t\t</dict>\n\t\t\t<key>isViewVisible</key>\n\t\t\t<true/>\n\t\t</dict>\n\t</array>\n\t<key>connectors</key>\n\t<dict/>\n\t<key>workflowMetaData</key>\n\t<dict>\n\t\t<key>serviceApplicationBundleID</key>\n\t\t<string></string>\n\t\t<key>serviceApplicationPath</key>\n\t\t<string></string>\n\t\t<key>serviceIconName</key>\n\t\t<string>NSActionTemplate</string>\n\t\t<key>serviceInputTypeIdentifier</key>\n\t\t<string>com.apple.Automator.nothing</string>\n\t\t<key>serviceOutputTypeIdentifier</key>\n\t\t<string>com.apple.Automator.nothing</string>\n\t\t<key>serviceProcessesInput</key>\n\t\t<false/>\n\t\t<key>workflowTypeIdentifier</key>\n\t\t<string>com.apple.Automator.servicesMenu</string>\n\t</dict>\n</dict>\n</plist>\n",
+    "total_lines": 102
+  },
+  "summary": "document.wflow: lines 1–102 of 102 (UTF-8).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "text_as_stored",
+      "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 102,
+    "total": 102
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "/Users/a/workspace/self/nimbot/app/Оттиск — печать из буфера.workflow/Contents/document.wflow"
+    }
+  ],
+  "links": []
+}

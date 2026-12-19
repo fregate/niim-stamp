@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Оттиск</string>
+<key>CFBundleDisplayName</key><string>Оттиск</string>
+<key>CFBundleExecutable</key><string>labeldesk</string>
+<key>CFBundleIdentifier</key><string>local.labeldesk.studio</string>
+<key>CFBundleVersion</key><string>6</string>
+<key>CFBundleShortVersionString</key><string>0.1.5</string>
+<key>CFBundleIconFile</key><string>AppIcon.icns</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSBluetoothAlwaysUsageDescription</key><string>Для поиска принтера и отправки этикеток по Bluetooth.</string>
+<key>NSBluetoothPeripheralUsageDescription</key><string>Для связи с принтером этикеток.</string>
+</dict></plist>

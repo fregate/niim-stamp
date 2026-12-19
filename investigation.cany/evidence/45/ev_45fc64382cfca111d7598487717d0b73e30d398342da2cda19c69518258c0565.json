@@ -1,0 +1,499 @@
+{
+  "id": "ev_45fc64382cfca111d7598487717d0b73e30d398342da2cda19c69518258c0565",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "c4190bc04b880917440e1c948b894b2778a41ebea4254a953988c2c061fdb53c",
+    "name": "App"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 85,
+    "mode": "regex",
+    "offset": 0,
+    "pattern": "gallery|material/list|material.*category|icon.*list|labeltemplate|/template/|[Pp]icture[Ll]ib"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x13595c0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/template/existsName"
+      },
+      {
+        "address": "0x1368b10",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/template_profile_extra.dart"
+      },
+      {
+        "address": "0x1369550",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/template_excel_data_sheet.dart"
+      },
+      {
+        "address": "0x136c5d0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/template_data_source.freezed.dart"
+      },
+      {
+        "address": "0x1374c20",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/template/delete2"
+      },
+      {
+        "address": "0x137ee60",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/constants.dart"
+      },
+      {
+        "address": "0x137f2a0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "assets/icons/data_source_setting_list.svg"
+      },
+      {
+        "address": "0x138d740",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/industryTemplate/template/"
+      },
+      {
+        "address": "0x138ea40",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "MaterialCategory.fromJson"
+      },
+      {
+        "address": "0x1393e00",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/template/user/"
+      },
+      {
+        "address": "0x13a0500",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/template/share/code/decode"
+      },
+      {
+        "address": "0x13aab20",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/template_data_source_range.dart"
+      },
+      {
+        "address": "0x13b0f70",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/template/ids"
+      },
+      {
+        "address": "0x13b76a0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/template_data_source_modify.dart"
+      },
+      {
+        "address": "0x13c9530",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/template/share/code"
+      },
+      {
+        "address": "0x13d32f0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "_requestMaterialCategory =>"
+      },
+      {
+        "address": "0x13dbf80",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/tube_file_setting.freezed.dart"
+      },
+      {
+        "address": "0x13e60f0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/template_data_source_info.g.dart"
+      },
+      {
+        "address": "0x13e8b50",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "MaterialCategory2"
+      },
+      {
+        "address": "0x13ea1d0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/template/recents-with-printing-list"
+      },
+      {
+        "address": "0x13eaa50",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/sts/template/content"
+      },
+      {
+        "address": "0x13f34b0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "openGalleryApp"
+      },
+      {
+        "address": "0x1403420",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_flutter_canvas/model/template/template_utils.dart"
+      },
+      {
+        "address": "0x140d3b0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "supportsGallerySave"
+      },
+      {
+        "address": "0x1412790",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/template/uploadUserRecentTemplate"
+      },
+      {
+        "address": "0x1415620",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "loadLabelTemplates"
+      },
+      {
+        "address": "0x1418f50",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/tube_file_setting.dart"
+      },
+      {
+        "address": "0x143d520",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "_singleMaterialCategoryListItem@2021332521"
+      },
+      {
+        "address": "0x145f120",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/tube_file_setting.g.dart"
+      },
+      {
+        "address": "0x146aec0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/template/getCloudTemplateByOneCode"
+      },
+      {
+        "address": "0x14851c0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/template/create2"
+      },
+      {
+        "address": "0x14bfde0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/template/updateName"
+      },
+      {
+        "address": "0x14cc390",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "_requestMaterialCategory@2013229454"
+      },
+      {
+        "address": "0x1505440",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/template_excel.dart"
+      },
+      {
+        "address": "0x1506140",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "requestMaterialCategory"
+      },
+      {
+        "address": "0x153e910",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:flutter/src/material/list_tile_theme.dart"
+      },
+      {
+        "address": "0x15474a0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": ", materialCategoryId: "
+      },
+      {
+        "address": "0x1550d30",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/template_profile.dart"
+      },
+      {
+        "address": "0x1568370",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/template_data_source_info.dart"
+      },
+      {
+        "address": "0x157e560",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "materialCategoryId"
+      },
+      {
+        "address": "0x1586800",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/template_enum.dart"
+      },
+      {
+        "address": "0x1598a10",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "saveImageToGallery"
+      },
+      {
+        "address": "0x159ab30",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/label_name_info.dart"
+      },
+      {
+        "address": "0x15af920",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/file_data_source.dart"
+      },
+      {
+        "address": "0x15c67c0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/template_data_source.g.dart"
+      },
+      {
+        "address": "0x15dbc50",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "dev.flutter.pigeon.quill_native_bridge_macos.QuillNativeBridgeApi.supportsGallerySave"
+      },
+      {
+        "address": "0x15ded20",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/template/getCloudTemplate/"
+      },
+      {
+        "address": "0x15eaea0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "_singleMaterialCategoryItem@2020397588"
+      },
+      {
+        "address": "0x1600540",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/file_data_source_rule.dart"
+      },
+      {
+        "address": "0x161c7b0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/template_data_source.dart"
+      },
+      {
+        "address": "0x163abd0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_flutter_canvas/model/material/material_category.dart"
+      },
+      {
+        "address": "0x1650bb0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/template/update2"
+      },
+      {
+        "address": "0x166cb20",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/canvas_font_model.dart"
+      },
+      {
+        "address": "0x167ad80",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:flutter/src/material/list_tile.dart"
+      },
+      {
+        "address": "0x168deb0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/template/myList2"
+      },
+      {
+        "address": "0x16a1710",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/template_excel_data.dart"
+      },
+      {
+        "address": "0x16c8e80",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "package:niimbot_template/models/template/template_data_source_info.freezed.dart"
+      }
+    ],
+    "total": 57
+  },
+  "summary": "57 strings match \"gallery|material/list|material.*category|icon.*list|labeltemplate|/template/|[Pp]icture[Ll]ib\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 57,
+    "total": 57
+  },
+  "locations": [],
+  "links": []
+}

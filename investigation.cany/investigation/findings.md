@@ -1,0 +1,3 @@
+# Findings
+
+- **fnd_1** SDK использует CoreBluetooth, в V3 пакет 55 55, команда, длина, данные, XOR, AA AA. Адреса и методы приведены в описании. (Worked it out; evidence: ev_9a0a5c651a1022788c73eb55f495efee4c1963e4e8863ab514b20762d490c7e0, ev_c6a481a03c30c96ee606e23cd01dccf0f8f17a2fe6b7380f1fe2ae80b4cb71c9, ev_531efe6aaa7c2da05ae6a059eab02523adb592e60b49d00573e8bdbb41595280, ev_9f773b2168f3f4794449a4be32c39f4625b226afb0d8ed8dd34e516507287501, ev_8658d7934c8c3f6fab3c9e50e96a1844d65498dd9623e3b1635f708193ecbe5a, ev_7320fc66327905403bd22989cc5dd8e9cb34e4a2c485e9f65a7179d83547170f)

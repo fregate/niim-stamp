@@ -1,0 +1,51 @@
+{
+  "id": "ev_ae6c90e0635479d59bdf2fd8adf67984ee1d6c86defa353d92a9d186d0c93cc2",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "582ca5c795950fdf980eb849c4556c8c29033221731bf85b3cda44cedff01c0f",
+    "name": "NIIMBOT"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 75,
+    "mode": "regex",
+    "offset": 0,
+    "pattern": "characteristic|peripheral|bluetooth|writeValue|printTask"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x1000af1bc",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__objc_methname",
+        "text": "writeValue:"
+      }
+    ],
+    "total": 1
+  },
+  "summary": "1 strings match \"characteristic|peripheral|bluetooth|writeValue|printTask\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [],
+  "links": []
+}

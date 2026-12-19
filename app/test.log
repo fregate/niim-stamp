@@ -1,0 +1,12 @@
+    Finished `test` profile [unoptimized] target(s) in 0.10s
+     Running unittests src/main.rs (target/debug/build/labeldesk/b5ebf0ad27efe942/out/labeldesk-b5ebf0ad27efe942)
+
+running 5 tests
+test printer::tests::stream ... ok
+test printer::tests::packing ... ok
+test printer::tests::profiles ... ok
+test tests::svg_to_paper ... ok
+test tests::gallery_and_dialogs ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.84s
+

@@ -1,0 +1,93 @@
+{
+  "id": "ev_531efe6aaa7c2da05ae6a059eab02523adb592e60b49d00573e8bdbb41595280",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "35145ee9a5e73e2e9498e101a9699474de9f93896942bab2c414050c38cf646d",
+    "name": "libjcPrinterSdk.dylib"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x1cd528"
+  },
+  "result": {
+    "calls": [
+      "___stack_chk_fail@stub",
+      "_objc_enumerationMutation@stub",
+      "sub_1d1a00",
+      "sub_1d1a20",
+      "sub_1d1a60",
+      "sub_1d1ae0",
+      "sub_1d1c00",
+      "sub_1d1e60",
+      "sub_1d1fa0",
+      "sub_1d1fe0",
+      "sub_1d2220",
+      "sub_1d2280",
+      "sub_1d2520",
+      "sub_1d2600",
+      "sub_1d2840",
+      "sub_1d29c0"
+    ],
+    "deep_engine_unavailable": {
+      "engine": "ghidra",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: this Ghidra has no decompiler program for this computer, which its public downloads leave out on macOS. Build it once by running `./gradlew buildNatives` in /Users/a/Library/Application Support/craft-anything/engines/ghidra/ghidra_12.2_PUBLIC/support/gradle).",
+      "reason": "open_failed",
+      "requested": true
+    },
+    "engine": "clean-room lifter (Deep mode fallback: Ghidra couldn't open this program)",
+    "entry": "0x1cd528",
+    "function": "-[JCBleControl peripheral:didDiscoverCharacteristicsForService:error:]",
+    "gotos": 18,
+    "inline_asm": 11,
+    "pseudo_code": "int64_t -[JCBleControl peripheral:didDiscoverCharacteristicsForService:error:](int64_t x0, int64_t x4)\n{\n    __asm(\"stp x28, x27, [sp, #-0x60]!\");\n    ((uint64_t*)(sp + 16))[0] = x26; ((uint64_t*)(sp + 16))[1] = x25;\n    ((uint64_t*)(sp + 0x20))[0] = x24; ((uint64_t*)(sp + 0x20))[1] = x23;\n    ((uint64_t*)(sp + 0x30))[0] = x22; ((uint64_t*)(sp + 0x30))[1] = x21;\n    ((uint64_t*)(sp + 0x40))[0] = x20; ((uint64_t*)(sp + 0x40))[1] = x19;\n    ((uint64_t*)(sp + 0x50))[0] = x29; ((uint64_t*)(sp + 0x50))[1] = x30;\n    x19 = x0;\n    x8 = *(void*)(x8);\n    var_60 = x8;\n    if (x4 != 0) {\nlabel_1cd580:\n        sub_1d1fe0(x19, x1, 0);\n        x8 = var_60;\n        x9 = *(void*)(x9);\n        if (x9 != x8) {\n            ___stack_chk_fail@stub();\n        } else {\n            x0 = x19;\n            x20 = stack_40[0]; x19 = stack_40[1];\n            x22 = stack_30[0]; x21 = stack_30[1];\n            x24 = stack_20[0]; x23 = stack_20[1];\n            x26 = stack_10[0]; x25 = stack_10[1];\n            x28 = stack_0[0]; x27 = stack_0[1];\n            return sub_1d1fa0(x0, x1, 0); /* tail call */\n        }\n    } else {\n        w8 = *(uint8_t*)(x19 + 9);\n        if (((w8 >> 0) & 1) != 0) {\n            goto label_1cd580;\n        } else {\n            x22 = x3;\n            x20 = x2;\n            x0 = sub_1d2280(*(uint64_t*)0x219a50);\n            if (w0 == 0) {\n                stack_8 = x20;\n                x0 = sub_1d1ae0(*(uint64_t*)0x219a08);\n                x21 = x0;\n                __asm(\"movi v0.2d, #0x0\");\n                __asm(\"stp q0, q0, [sp, #0x50]\");\n                __asm(\"stp q0, q0, [sp, #0x70]\");\n                x0 = sub_1d1c00(x22);\n                x23 = x0;\n                x0 = sub_1d1e60(x0, x1, sp + 0x50, x29 - 0xe0, 16);\n                if (x0 == 0) {\nlabel_1cd71c:\n                    __asm(\"movi v0.2d, #0x0\");\n                    __asm(\"stp q0, q0, [sp, #0x30]\");\n                    __asm(\"stp q0, q0, [sp, #0x10]\");\n                    x0 = sub_1d1e60(x21, x1, sp + 16, sp + 0x90, 16);\n                    if (x0 == 0) {\nlabel_1cd7d0:\n                        sub_1d1fe0(x19, x1, 0);\n                        x0 = x19;\n                        w2 = 0;\n                    } else {\n                        x24 = x0;\n                        x22 = 0;\n                        x23 = 0;\n                        x8 = stack_20;\n                        x20 = *(void*)(x8);\n                        while (true) {\nlabel_1cd754:\n                            x26 = 0;\n                        }\nlabel_1cd6cc:\n                        __asm(\"ccmp x22, #0x0, #0x4, ne\");\n                        if (x22 == 0) {\n                            goto label_1cd7d0;\n                        } else {\n                            sub_1d2840(x19, x1, x22);\n                            x20 = stack_8;\n                            sub_1d2600(x20, x1, x23);\n                            sub_1d29c0(x20, x1, 1, x23);\n                            sub_1d1fe0(x19, x1, 1);\n                            x0 = x19;\n                            w2 = 1;\n                        }\n                    }\n                } else {\n                    x26 = x0;\n                    x8 = stack_60;\n                    x20 = *(void*)(x8);\n                    x24 += 0xba8;\n                    x25 += 0xbc8;\n                    while (true) {\nlabel_1cd628:\n                        x27 = 0;\n                    }\nlabel_1cd6c0:\n                    goto label_1cd71c;\n                }\nlabel_1cd7e4:\n                sub_1d1fa0();\n                x8 = var_60;\n                x9 = *(void*)(x9);\n                if (x9 != x8) {\n                    ___stack_chk_fail@stub();\n                } else {\n                    x20 = stack_40[0]; x19 = stack_40[1];\n                    x22 = stack_30[0]; x21 = stack_30[1];\n                    x24 = stack_20[0]; x23 = stack_20[1];\n                    x26 = stack_10[0]; x25 = stack_10[1];\n                    x28 = stack_0[0]; x27 = stack_0[1];\n                    return x0;\n                }\n            } else {\n                goto label_1cd580;\n            }\n        }\n    }\n    while (true) {\nlabel_1cd62c:\n        x8 = stack_60;\n        x8 = *(void*)(x8);\n        if (x8 != x20) {\n            _objc_enumerationMutation@stub(x23);\n        }\n    }\nlabel_1cd6a4:\n    x0 = sub_1d1e60(x23, x1, sp + 0x50, x29 - 0xe0, 16);\n    x26 = x0;\n    if (x0 != 0) {\n        goto label_1cd628;\n    } else {\n        goto label_1cd6c0;\n    }\n    goto label_1cd7e4;\n    x8 = stack_58;\n    x22 = *(void*)(x8 + (x27 << 3));\n    sub_1d1a00(x22);\n    x0 = sub_1d1a20();\n    x28 = x0;\n    x0 = sub_1d2220(x0, x1, x24);\n    if (((w0 >> 0) & 1) != 0) {\nlabel_1cd6c4:\n        x23 = x22;\n        if (x22 == 0) {\n            goto label_1cd71c;\n        } else {\n            goto label_1cd6cc;\n        }\n    } else {\n        x0 = sub_1d2220(x28, x1, x25);\n        if (((w0 >> 0) & 1) != 0) {\n            goto label_1cd6c4;\n        } else {\n            x2 += 0xbe8;\n            x0 = sub_1d2220(x28);\n            if (((w0 >> 0) & 1) != 0) {\n                goto label_1cd6c4;\n            } else {\n                sub_1d1a60(x21, x1, x22);\n                x27 += 1;\n                if (x26 != x27) {\n                    goto label_1cd62c;\n                } else {\n                    goto label_1cd6a4;\n                }\n            }\n        }\n    }\n    goto label_1cd7e4;\n    while (true) {\nlabel_1cd758:\n        x8 = stack_20;\n        x8 = *(void*)(x8);\n        if (x8 != x20) {\n            _objc_enumerationMutation@stub(x21);\n        }\n    }\n    goto label_1cd6cc;\n    x8 = stack_18;\n    x25 = *(void*)(x8 + (x26 << 3));\n    x0 = sub_1d2520(x25);\n    __asm(\"csel x23, x23, x25, eq\");\n    x0 = sub_1d2520(x25);\n    __asm(\"csel x22, x22, x25, eq\");\n    __asm(\"ccmp x22, #0x0, #0x4, ne\");\n    if (x22 == 0) {\n        x26 += 1;\n        if (x24 != x26) {\n            goto label_1cd758;\n        } else {\n            x0 = sub_1d1e60(x21, x1, sp + 16, sp + 0x90, 16);\n            x24 = x0;\n            if (x0 != 0) {\n                goto label_1cd754;\n            } else {\n            }\n        }\n    }\n    goto label_1cd6cc;\n}\n",
+    "signature": "int64_t -[JCBleControl peripheral:didDiscoverCharacteristicsForService:error:](int64_t x0, int64_t x4)",
+    "strings": [],
+    "structured": false
+  },
+  "summary": "Pseudo-C for -[JCBleControl peripheral:didDiscoverCharacteristicsForService:error:] (195 lines, partly unstructured). Deep mode was on but Ghidra wasn't used (Ghidra couldn't open this program), so this is the built-in decompiler's answer.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "register_level",
+      "message": "variables are machine registers and stack slots; types are not recovered"
+    },
+    {
+      "code": "calling_convention_assumed",
+      "message": "call arguments follow the usual arm64 convention and may be wrong for unusual functions"
+    },
+    {
+      "code": "conditions_from_flags",
+      "message": "branch conditions are rebuilt from the last compare and may be approximate"
+    },
+    {
+      "code": "unstructured_flow",
+      "message": "18 gotos remain where the control flow isn't a simple if/loop"
+    },
+    {
+      "code": "inline_asm",
+      "message": "11 instructions have no C rule and are shown as __asm(...)"
+    },
+    {
+      "code": "deep_engine_unavailable",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: this Ghidra has no decompiler program for this computer, which its public downloads leave out on macOS. Build it once by running `./gradlew buildNatives` in /Users/a/Library/Application Support/craft-anything/engines/ghidra/ghidra_12.2_PUBLIC/support/gradle). So this came from the built-in decompiler, which is less exact."
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x1cd528"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

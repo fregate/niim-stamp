@@ -1,0 +1,82 @@
+{
+  "id": "ev_34e90190ac4cd781dd5c291268ac1665bb510f0e076347781921ccb12810ff42",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "35145ee9a5e73e2e9498e101a9699474de9f93896942bab2c414050c38cf646d",
+    "name": "libjcPrinterSdk.dylib"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x1c8730"
+  },
+  "result": {
+    "calls": [
+      "__ZN6serial6Serial5writeERKNSt3__16vectorIhNS1_9allocatorIhEEEE",
+      "__ZNSt3__15mutex4lockEv@stub",
+      "__ZNSt3__15mutex6unlockEv@stub",
+      "__ZNSt3__16vectorIhNS_9allocatorIhEEE18__insert_with_sizeB8ne190102IPhS5_EENS_11__wrap_iterIS5_EENS6_IPKhEET_T0_l",
+      "__ZdlPv@stub"
+    ],
+    "deep_engine_unavailable": {
+      "engine": "ghidra",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: this Ghidra has no decompiler program for this computer, which its public downloads leave out on macOS. Build it once by running `./gradlew buildNatives` in /Users/a/Library/Application Support/craft-anything/engines/ghidra/ghidra_12.2_PUBLIC/support/gradle).",
+      "reason": "open_failed",
+      "requested": true
+    },
+    "engine": "clean-room lifter (Deep mode fallback: Ghidra couldn't open this program)",
+    "entry": "0x1c8730",
+    "function": "__ZN23SerialPortCommunication9writeDataEPhi",
+    "gotos": 1,
+    "inline_asm": 1,
+    "pseudo_code": "int64_t __ZN23SerialPortCommunication9writeDataEPhi(int64_t x1)\n{\n    ((uint64_t*)(sp + 0x30))[0] = x22; ((uint64_t*)(sp + 0x30))[1] = x21;\n    ((uint64_t*)(sp + 0x40))[0] = x20; ((uint64_t*)(sp + 0x40))[1] = x19;\n    ((uint64_t*)(sp + 0x50))[0] = x29; ((uint64_t*)(sp + 0x50))[1] = x30;\n    if (x1 == 0) {\n        w20 = -1;\n        x0 = x20;\n        x20 = stack_40[0]; x19 = stack_40[1];\n        x22 = stack_30[0]; x21 = stack_30[1];\n        return x0;\n    } else {\n        x19 = x0;\n        ((uint64_t*)(sp + 0x18))[0] = xzr; ((uint64_t*)(sp + 0x18))[1] = xzr;\n        __asm(\"sxtw x4, w2\");\n        stack_28 = xzr;\n        x3 = x1 + x4;\n        x2 = x1;\n        __ZNSt3__16vectorIhNS_9allocatorIhEEE18__insert_with_sizeB8ne190102IPhS5_EENS_11__wrap_iterIS5_EENS6_IPKhEET_T0_l(sp + 0x18, 0, x2, x3);\n        __ZNSt3__15mutex4lockEv@stub(x19 + 0x28);\n        x0 = *(void*)(x19 + 0x20);\n        if (x0 == 0) {\n            w20 = -1;\n            __ZNSt3__15mutex6unlockEv@stub(x19 + 0x28);\n            x0 = stack_18;\n            if (x0 == 0) {\n                x0 = x20;\n                x20 = stack_40[0]; x19 = stack_40[1];\n                x22 = stack_30[0]; x21 = stack_30[1];\n                return x0;\n            } else {\nlabel_1c89cc:\n                stack_20 = x0;\n                __ZdlPv@stub();\n                x0 = x20;\n                x20 = stack_40[0]; x19 = stack_40[1];\n                x22 = stack_30[0]; x21 = stack_30[1];\n                return x0;\n            }\n        } else {\n            __ZN6serial6Serial5writeERKNSt3__16vectorIhNS1_9allocatorIhEEEE(x0, sp + 0x18);\n            w20 = 1;\n            __ZNSt3__15mutex6unlockEv@stub(x19 + 0x28);\n            x0 = stack_18;\n            if (x0 != 0) {\n                goto label_1c89cc;\n            } else {\n                x0 = x20;\n                x20 = stack_40[0]; x19 = stack_40[1];\n                x22 = stack_30[0]; x21 = stack_30[1];\n                return x0;\n            }\n        }\n    }\n}\n",
+    "signature": "int64_t __ZN23SerialPortCommunication9writeDataEPhi(int64_t x1)",
+    "strings": [],
+    "structured": false
+  },
+  "summary": "Pseudo-C for __ZN23SerialPortCommunication9writeDataEPhi (55 lines, partly unstructured). Deep mode was on but Ghidra wasn't used (Ghidra couldn't open this program), so this is the built-in decompiler's answer.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "register_level",
+      "message": "variables are machine registers and stack slots; types are not recovered"
+    },
+    {
+      "code": "calling_convention_assumed",
+      "message": "call arguments follow the usual arm64 convention and may be wrong for unusual functions"
+    },
+    {
+      "code": "conditions_from_flags",
+      "message": "branch conditions are rebuilt from the last compare and may be approximate"
+    },
+    {
+      "code": "unstructured_flow",
+      "message": "1 gotos remain where the control flow isn't a simple if/loop"
+    },
+    {
+      "code": "inline_asm",
+      "message": "1 instructions have no C rule and are shown as __asm(...)"
+    },
+    {
+      "code": "deep_engine_unavailable",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: this Ghidra has no decompiler program for this computer, which its public downloads leave out on macOS. Build it once by running `./gradlew buildNatives` in /Users/a/Library/Application Support/craft-anything/engines/ghidra/ghidra_12.2_PUBLIC/support/gradle). So this came from the built-in decompiler, which is less exact."
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x1c8730"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

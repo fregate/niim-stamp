@@ -1,0 +1,82 @@
+{
+  "id": "ev_a259528bb351f0e1b87934120741b3c87f502042f87f230c5021493a172fa510",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "35145ee9a5e73e2e9498e101a9699474de9f93896942bab2c414050c38cf646d",
+    "name": "libjcPrinterSdk.dylib"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x1c8ac0"
+  },
+  "result": {
+    "calls": [
+      "__ZN6serial6Serial5closeEv",
+      "__ZN6serial6SerialC1ERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEEjNS_7TimeoutENS_10bytesize_tENS_8parity_tENS_10stopbits_tENS_13flowcontrol_tE",
+      "__ZNK6serial6Serial6isOpenEv",
+      "__ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEaSERKS5_@stub",
+      "__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m",
+      "__Znwm@stub",
+      "x8"
+    ],
+    "deep_engine_unavailable": {
+      "engine": "ghidra",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: this Ghidra has no decompiler program for this computer, which its public downloads leave out on macOS. Build it once by running `./gradlew buildNatives` in /Users/a/Library/Application Support/craft-anything/engines/ghidra/ghidra_12.2_PUBLIC/support/gradle).",
+      "reason": "open_failed",
+      "requested": true
+    },
+    "engine": "clean-room lifter (Deep mode fallback: Ghidra couldn't open this program)",
+    "entry": "0x1c8ac0",
+    "function": "__ZN23SerialPortCommunication18initPrinterConnectENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEES6_",
+    "gotos": 1,
+    "inline_asm": 0,
+    "pseudo_code": "int32_t __ZN23SerialPortCommunication18initPrinterConnectENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEES6_(int64_t x0, int64_t x2)\n{\n    ((uint64_t*)(sp + 0x40))[0] = x22; ((uint64_t*)(sp + 0x40))[1] = x21;\n    ((uint64_t*)(sp + 0x50))[0] = x20; ((uint64_t*)(sp + 0x50))[1] = x19;\n    ((uint64_t*)(sp + 0x60))[0] = x29; ((uint64_t*)(sp + 0x60))[1] = x30;\n    x20 = x2;\n    x19 = x0;\n    __ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(x0, \"enter initPrinterConnect\", 0x18);\n    x0 = *(void*)(x19 + 0x20);\n    if (x0 == 0) {\nlabel_1c8b40:\n        w0 = __Znwm@stub(0x28);\n        x21 = x0;\n        0 = *(uint64_t*)0x2016c0;\n        stack_20 = 0;\n        stack_30 = wzr;\n        __ZN6serial6SerialC1ERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEEjNS_7TimeoutENS_10bytesize_tENS_8parity_tENS_10stopbits_tENS_13flowcontrol_tE(x0, x20, 0x38400, sp + 0x20, 8, 0, 1, 0);\n        *(void*)(x19 + 0x20) = x21;\n        __ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEaSERKS5_@stub(x21 + 8, x19 + 8);\n        w0 = __ZNK6serial6Serial6isOpenEv(*(void*)(x19 + 0x20));\n        if (((w0 >> 0) & 1) == 0) {\n            x0 = *(void*)(x19 + 0x20);\n            if (x0 != 0) {\n                x8 = *(void*)(x0);\n                x8 = *(void*)(x8 + 8);\n                (*x8)();\n            }\n            *(void*)(x19 + 0x20) = xzr;\n            w0 = -2;\n            x20 = stack_50[0]; x19 = stack_50[1];\n            x22 = stack_40[0]; x21 = stack_40[1];\n            return w0;\n        } else {\n            w0 = 1;\n            x20 = stack_50[0]; x19 = stack_50[1];\n            x22 = stack_40[0]; x21 = stack_40[1];\n            return w0;\n        }\n    } else {\n        w0 = __ZNK6serial6Serial6isOpenEv();\n        if (((w0 >> 0) & 1) == 0) {\n            x0 = *(void*)(x19 + 0x20);\n            if (x0 != 0) {\n                __ZN6serial6Serial5closeEv();\n                x0 = *(void*)(x19 + 0x20);\n                if (x0 != 0) {\n                    x8 = *(void*)(x0);\n                    x8 = *(void*)(x8 + 8);\n                    (*x8)();\n                }\n                *(void*)(x19 + 0x20) = xzr;\n            }\n            goto label_1c8b40;\n        } else {\n            w0 = 1;\n            x20 = stack_50[0]; x19 = stack_50[1];\n            x22 = stack_40[0]; x21 = stack_40[1];\n            return w0;\n        }\n    }\n}\n",
+    "signature": "int32_t __ZN23SerialPortCommunication18initPrinterConnectENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEES6_(int64_t x0, int64_t x2)",
+    "strings": [
+      "enter initPrinterConnect"
+    ],
+    "structured": false
+  },
+  "summary": "Pseudo-C for __ZN23SerialPortCommunication18initPrinterConnectENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEES6_ (61 lines, partly unstructured). Deep mode was on but Ghidra wasn't used (Ghidra couldn't open this program), so this is the built-in decompiler's answer.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "register_level",
+      "message": "variables are machine registers and stack slots; types are not recovered"
+    },
+    {
+      "code": "calling_convention_assumed",
+      "message": "call arguments follow the usual arm64 convention and may be wrong for unusual functions"
+    },
+    {
+      "code": "conditions_from_flags",
+      "message": "branch conditions are rebuilt from the last compare and may be approximate"
+    },
+    {
+      "code": "unstructured_flow",
+      "message": "1 gotos remain where the control flow isn't a simple if/loop"
+    },
+    {
+      "code": "deep_engine_unavailable",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: this Ghidra has no decompiler program for this computer, which its public downloads leave out on macOS. Build it once by running `./gradlew buildNatives` in /Users/a/Library/Application Support/craft-anything/engines/ghidra/ghidra_12.2_PUBLIC/support/gradle). So this came from the built-in decompiler, which is less exact."
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x1c8ac0"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

@@ -1,0 +1,95 @@
+{
+  "id": "ev_8658d7934c8c3f6fab3c9e50e96a1844d65498dd9623e3b1635f708193ecbe5a",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "35145ee9a5e73e2e9498e101a9699474de9f93896942bab2c414050c38cf646d",
+    "name": "libjcPrinterSdk.dylib"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "regex",
+    "offset": 0,
+    "pattern": "^FFE1|^BEF8|^E781|^0000E0FF"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x200b15",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x216b58",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "E7810A71-73AE-499D-8C15-FAA9AEF0C3F2"
+      },
+      {
+        "address": "0x200b3a",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x216b78",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "0000E0FF-3C17-D293-8E48-14FE2E4DA212"
+      },
+      {
+        "address": "0x200b84",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x216bb8",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "BEF8D6C9-9C21-4C9E-B632-BD58C1009F9F"
+      },
+      {
+        "address": "0x200ba9",
+        "reference_count": 1,
+        "references": [
+          {
+            "from": "0x216bd8",
+            "function": null
+          }
+        ],
+        "references_capped": false,
+        "section": "__cstring",
+        "text": "FFE1"
+      }
+    ],
+    "total": 4
+  },
+  "summary": "4 strings match \"^FFE1|^BEF8|^E781|^0000E0FF\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 4,
+    "total": 4
+  },
+  "locations": [],
+  "links": []
+}

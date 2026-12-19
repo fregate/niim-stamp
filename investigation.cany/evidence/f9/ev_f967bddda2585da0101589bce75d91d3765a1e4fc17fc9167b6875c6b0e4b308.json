@@ -1,0 +1,137 @@
+{
+  "id": "ev_f967bddda2585da0101589bce75d91d3765a1e4fc17fc9167b6875c6b0e4b308",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "35145ee9a5e73e2e9498e101a9699474de9f93896942bab2c414050c38cf646d",
+    "name": "libjcPrinterSdk.dylib"
+  },
+  "operation": "core_target_triage",
+  "params": {
+    "path": null
+  },
+  "result": {
+    "architecture": "arm64",
+    "bits": 64,
+    "dotnet_arch": null,
+    "entry_point": null,
+    "flutter": {
+      "confidence": "observed",
+      "dart_code": "/Applications/NIIMBOT 2.app/Contents/Frameworks/../Frameworks/App.framework/App",
+      "evidence": "a Flutter build's files beside the program (../Frameworks/App.framework/App, ../Frameworks/App.framework/Resources/flutter_assets, ../Frameworks/FlutterMacOS.framework)",
+      "files": [
+        {
+          "path": "/Applications/NIIMBOT 2.app/Contents/Frameworks/../Frameworks/App.framework/App",
+          "role": "dart_code"
+        },
+        {
+          "path": "/Applications/NIIMBOT 2.app/Contents/Frameworks/../Frameworks/App.framework/Resources/flutter_assets",
+          "role": "assets"
+        },
+        {
+          "path": "/Applications/NIIMBOT 2.app/Contents/Frameworks/../Frameworks/FlutterMacOS.framework",
+          "role": "engine"
+        }
+      ]
+    },
+    "format": "mach-o",
+    "format_name": "Mach-O (macOS, iOS)",
+    "kind": "shared-library",
+    "libraries": [
+      "@rpath/libjsoncpp.24.dylib",
+      "@rpath/libglog.0.dylib",
+      "@rpath/libz.1.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+      "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+      "/System/Library/Frameworks/CoreBluetooth.framework/Versions/A/CoreBluetooth",
+      "/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit",
+      "/usr/lib/libobjc.A.dylib",
+      "/usr/lib/libc++.1.dylib",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation"
+    ],
+    "next_steps": [
+      {
+        "args": {
+          "path": "/Applications/NIIMBOT 2.app/Contents/Frameworks/../Frameworks/App.framework/App"
+        },
+        "tool": "apple_macho_show",
+        "why": "inspect the Mach-O framework containing the app's compiled Dart code"
+      },
+      {
+        "tool": "core_overview_show",
+        "why": "a one-page summary: sections, imports, counts"
+      },
+      {
+        "tool": "native_functions_list",
+        "why": "every function we found"
+      },
+      {
+        "tool": "native_strings_find",
+        "why": "find text the program shows or uses"
+      },
+      {
+        "tool": "native_function_study",
+        "why": "a full dossier on one function (start with main or the entry point)"
+      },
+      {
+        "tool": "core_feature_find",
+        "why": "follow a word you see in the app to the code behind it"
+      },
+      {
+        "tool": "apple_objc_classes_list",
+        "why": "Objective-C classes and their methods"
+      }
+    ],
+    "operating_system": "Mac",
+    "plain_english": "libjcPrinterSdk.dylib is a library (code other programs load) for Mac, built for arm64 (64-bit). It looks like it was made with Objective-C. Its own code is compiled Dart (a Dart AOT snapshot) in /Applications/NIIMBOT 2.app/Contents/Frameworks/../Frameworks/App.framework/App, not in this file: analyse that file.",
+    "recommended_toolsets": [
+      "core",
+      "native",
+      "apple"
+    ],
+    "stripped": false,
+    "symbol_table_stripped": false,
+    "toolchain_hints": [
+      {
+        "category": "language",
+        "evidence": "Objective-C metadata sections",
+        "id": "objc",
+        "label": "Objective-C",
+        "strength": "strong"
+      },
+      {
+        "category": "framework",
+        "evidence": "a Flutter build's files beside the program (../Frameworks/App.framework/App, ../Frameworks/App.framework/Resources/flutter_assets, ../Frameworks/FlutterMacOS.framework)",
+        "id": "flutter",
+        "label": "Flutter (Dart)",
+        "strength": "strong"
+      }
+    ]
+  },
+  "summary": "libjcPrinterSdk.dylib is a library (code other programs load) for Mac, built for arm64 (64-bit). It looks like it was made with Objective-C. Its own code is compiled Dart (a Dart AOT snapshot) in /Applications/NIIMBOT 2.app/Contents/Frameworks/../Frameworks/App.framework/App, not in this file: analyse that file.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "heuristic_hints",
+      "message": "toolchain and packer hints come from markers that can be faked or borrowed"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "/Applications/NIIMBOT 2.app/Contents/Frameworks/../Frameworks/App.framework/App",
+      "label": "compiled Dart code (Dart AOT snapshot)"
+    }
+  ],
+  "links": []
+}

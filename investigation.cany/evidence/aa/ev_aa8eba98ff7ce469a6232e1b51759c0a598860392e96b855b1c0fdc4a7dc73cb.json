@@ -1,0 +1,68 @@
+{
+  "id": "ev_aa8eba98ff7ce469a6232e1b51759c0a598860392e96b855b1c0fdc4a7dc73cb",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "35145ee9a5e73e2e9498e101a9699474de9f93896942bab2c414050c38cf646d",
+    "name": "libjcPrinterSdk.dylib"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x14bdb0"
+  },
+  "result": {
+    "calls": [],
+    "deep_engine_unavailable": {
+      "engine": "ghidra",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: this Ghidra has no decompiler program for this computer, which its public downloads leave out on macOS. Build it once by running `./gradlew buildNatives` in /Users/a/Library/Application Support/craft-anything/engines/ghidra/ghidra_12.2_PUBLIC/support/gradle).",
+      "reason": "open_failed",
+      "requested": true
+    },
+    "engine": "clean-room lifter (Deep mode fallback: Ghidra couldn't open this program)",
+    "entry": "0x14bdb0",
+    "function": "__ZN12cPrinter_New13findUSBDeviceERNSt3__16vectorI15InnerUSBPrinterNS0_9allocatorIS2_EEEE",
+    "gotos": 0,
+    "inline_asm": 0,
+    "pseudo_code": "void __ZN12cPrinter_New13findUSBDeviceERNSt3__16vectorI15InnerUSBPrinterNS0_9allocatorIS2_EEEE()\n{\n    return;\n}\n",
+    "signature": "void __ZN12cPrinter_New13findUSBDeviceERNSt3__16vectorI15InnerUSBPrinterNS0_9allocatorIS2_EEEE()",
+    "strings": [],
+    "structured": true
+  },
+  "summary": "Pseudo-C for __ZN12cPrinter_New13findUSBDeviceERNSt3__16vectorI15InnerUSBPrinterNS0_9allocatorIS2_EEEE (4 lines). Deep mode was on but Ghidra wasn't used (Ghidra couldn't open this program), so this is the built-in decompiler's answer.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "register_level",
+      "message": "variables are machine registers and stack slots; types are not recovered"
+    },
+    {
+      "code": "calling_convention_assumed",
+      "message": "call arguments follow the usual arm64 convention and may be wrong for unusual functions"
+    },
+    {
+      "code": "conditions_from_flags",
+      "message": "branch conditions are rebuilt from the last compare and may be approximate"
+    },
+    {
+      "code": "deep_engine_unavailable",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: this Ghidra has no decompiler program for this computer, which its public downloads leave out on macOS. Build it once by running `./gradlew buildNatives` in /Users/a/Library/Application Support/craft-anything/engines/ghidra/ghidra_12.2_PUBLIC/support/gradle). So this came from the built-in decompiler, which is less exact."
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x14bdb0"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

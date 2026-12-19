@@ -1,0 +1,97 @@
+{
+  "id": "ev_254ad49bf0a4acfa08ce8f6c06e761a313481cc168b587c53fccf228230a6124",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "35145ee9a5e73e2e9498e101a9699474de9f93896942bab2c414050c38cf646d",
+    "name": "libjcPrinterSdk.dylib"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x65f50"
+  },
+  "result": {
+    "calls": [
+      "__Z12HexStrToBytePKcPhi",
+      "__Z14getXorCheckSumNSt3__16vectorIhNS_9allocatorIhEEEE",
+      "__ZNKSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE3strEv",
+      "__ZNKSt3__16vectorIdNS_9allocatorIdEEE20__throw_length_errorB8ne190102Ev",
+      "__ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKc@stub",
+      "__ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEED2Ev@stub",
+      "__ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEElsEi@stub",
+      "__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEEC2Ev@stub",
+      "__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEED2Ev@stub",
+      "__ZNSt3__18ios_base4initEPv@stub",
+      "__ZNSt3__19basic_iosIcNS_11char_traitsIcEEED2Ev@stub",
+      "__ZdlPv@stub",
+      "__Znwm@stub",
+      "___stack_chk_fail@stub",
+      "_bzero@stub",
+      "_calloc@stub",
+      "_free@stub",
+      "_malloc@stub",
+      "_memcpy@stub",
+      "_strlen@stub"
+    ],
+    "deep_engine_unavailable": {
+      "engine": "ghidra",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: this Ghidra has no decompiler program for this computer, which its public downloads leave out on macOS. Build it once by running `./gradlew buildNatives` in /Users/a/Library/Application Support/craft-anything/engines/ghidra/ghidra_12.2_PUBLIC/support/gradle).",
+      "reason": "open_failed",
+      "requested": true
+    },
+    "engine": "clean-room lifter (Deep mode fallback: Ghidra couldn't open this program)",
+    "entry": "0x65f50",
+    "function": "__ZN11Cb21Printer14packageCommandEPhS0_i",
+    "gotos": 4,
+    "inline_asm": 12,
+    "pseudo_code": "int64_t __ZN11Cb21Printer14packageCommandEPhS0_i(int64_t x1, int64_t x2, int64_t x3)\n{\n    __asm(\"stp x28, x27, [sp, #-0x60]!\");\n    ((uint64_t*)(sp + 16))[0] = x26; ((uint64_t*)(sp + 16))[1] = x25;\n    ((uint64_t*)(sp + 0x20))[0] = x24; ((uint64_t*)(sp + 0x20))[1] = x23;\n    ((uint64_t*)(sp + 0x30))[0] = x22; ((uint64_t*)(sp + 0x30))[1] = x21;\n    ((uint64_t*)(sp + 0x40))[0] = x20; ((uint64_t*)(sp + 0x40))[1] = x19;\n    ((uint64_t*)(sp + 0x50))[0] = x29; ((uint64_t*)(sp + 0x50))[1] = x30;\n    x21 = x3;\n    x20 = x2;\n    x22 = x1;\n    x19 = x8;\n    x8 = *(void*)(x8);\n    var_60 = x8;\n    w8 = 0xaaaa;\n    stack_15c = w8;\n    stack_15e = wzr;\n    x26 = sp + 0x170;\n    _bzero@stub(x26 + 4, 0x3fc);\n    w8 = 0x5555;\n    stack_170 = w8;\n    w8 = *(uint16_t*)(x22);\n    stack_172 = w8;\n    if (w21 > 0xff) {\n        x23 = sp + 0x50;\n        stack_f0 = xzr;\n        x8 += 0x358;\n        x9 = x8 + 0x18;\n        x8 += 0x40;\n        stack_50 = x9;\n        stack_c0 = x8;\n        __ZNSt3__18ios_base4initEPv@stub(x23 + 0x70, x23 + 8);\n        stack_148 = xzr;\n        w8 = -1;\n        stack_150 = w8;\n        x24 += 0x2e8;\n        x8 = x24 + 0x18;\n        x9 = x24 + 0x40;\n        stack_50 = x8;\n        stack_c0 = x9;\n        __ZNSt3__115basic_streambufIcNS_11char_traitsIcEEEC2Ev@stub(x23 + 8);\n        x25 += 0x3c0;\n        x8 = x25 + 16;\n        stack_58 = x8;\n        __asm(\"movi v0.2d, #0x0\");\n        *(void*)(x23 + 0x48) = 0;\n        *(void*)(x23 + 0x58) = 0;\n        w8 = 16;\n        stack_b8 = w8;\n        x8 = stack_50;\n        x8 = *(void*)(x8 - 0x18);\n        x9 = sp + 0x50;\n        x8 = x9 + x8;\n        w9 = *(void*)(x8 + 8);\n        w10 = -0x4b;\n        w9 &= w10;\n        w9 |= 8;\n        *(void*)(x8 + 8) = w9;\n        __ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEElsEi@stub(sp + 0x50, x21);\n        x8 = sp + 0x38;\n        __ZNKSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE3strEv(x23 + 8);\n        x8 = sp + 0x20;\n        __ZNKSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE3strEv(x23 + 8);\n        w8 = (uint32_t)*(int8_t*)(sp + 0x37);\n        if (((w8 >> 31) & 1) != 0) {\n            x0 = stack_20[0]; x22 = stack_20[1];\n            __ZdlPv@stub();\n            if (((w22 >> 0) & 1) != 0) {\nlabel_660b4:\n                x8 = sp + 0x20;\n                __ZNKSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE3strEv(x23 + 8);\n                x2 += 0x9fb;\n                x0 = __ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEmPKc@stub(sp + 0x20, 0);\n                x22 = sp + 0x160;\n                x27 = *(void*)(x0)[0]; x8 = *(void*)(x0)[1];\n                stack_160 = x8;\n                x8 = *(void*)(x0 + 15);\n                *(void*)(x22 + 7) = x8;\n                w28 = *(uint8_t*)(x0 + 0x17);\n                ((uint64_t*)(x0 + 8))[0] = xzr; ((uint64_t*)(x0 + 8))[1] = xzr;\n                *(void*)(x0) = xzr;\n                w8 = (uint32_t)*(int8_t*)(sp + 0x4f);\n                if (((w8 >> 31) & 1) != 0) {\n                    __ZdlPv@stub(stack_38);\n                }\n                x8 = stack_160;\n                ((uint64_t*)(sp + 0x38))[0] = x27; ((uint64_t*)(sp + 0x38))[1] = x8;\n                x8 = *(void*)(x22 + 7);\n                stack_47 = x8;\n                stack_4f = w28;\n                w8 = (uint32_t)*(int8_t*)(sp + 0x37);\n                if (((w8 >> 31) & 1) != 0) {\n                    __ZdlPv@stub(stack_20);\n                }\n            }\n        } else {\n            w8 &= 0xff;\n            if (((w8 >> 0) & 1) != 0) {\n                goto label_660b4;\n            } else {\n            }\n        }\n        x8 = sp + 0x20;\n        __ZNKSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE3strEv(x23 + 8);\n        w8 = (uint32_t)*(int8_t*)(sp + 0x37);\n        if (((w8 >> 31) & 1) != 0) {\n            x8 = stack_28;\n            x0 = _malloc@stub(x8 + 1);\n            x22 = x0;\n            __ZdlPv@stub(stack_20);\n        } else {\n            x8 &= 0xff;\n            x0 = _malloc@stub(x8 + 1);\n            x22 = x0;\n        }\n        x8 = sp + 0x20;\n        __ZNKSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE3strEv(x23 + 8);\n        w8 = (uint32_t)*(int8_t*)(sp + 0x37);\n        if (((w8 >> 31) & 1) != 0) {\n            x8 = stack_28;\n            _bzero@stub(x22, x8 + 1);\n            __ZdlPv@stub(stack_20);\n        } else {\n            x8 &= 0xff;\n            _bzero@stub(x22, x8 + 1);\n        }\n        w8 = *(uint8_t*)(sp + 0x4f);\n        __asm(\"sxtb w9, w8\");\n        x10 = stack_38;\n        w11 = stack_40;\n        x12 = sp + 0x38;\n        __asm(\"csel w2, w11, w8, lt\");\n        __asm(\"csel x0, x10, x12, lt\");\n        __Z12HexStrToBytePKcPhi(x0, x22);\n        x8 = sp + 0x170;\n        w27 = *(uint8_t*)(sp + 0x4f);\n        __asm(\"sxtb w9, w27\");\n        x28 = stack_40;\n        __asm(\"csel x9, x28, x27, lt\");\n        __asm(\"lsr x2, x9, #0x1\");\n        _memcpy@stub(x8 + 3, x22, x2);\n        if (x22 != 0) {\n            _free@stub(x22);\n        }\n        if (((w27 >> 7) & 1) != 0) {\n            w8 = w28 + ((uint32_t)w28 >> 31);\n            __asm(\"asr w22, w8, #0x1\");\n            __ZdlPv@stub(stack_38);\n        } else {\n            __asm(\"lsr w22, w27, #0x1\");\n        }\n        x8 = x24 + 0x18;\n        x9 = x24 + 0x40;\n        stack_c0 = x9;\n        x9 = x25 + 16;\n        ((uint64_t*)(sp + 0x50))[0] = x8; ((uint64_t*)(sp + 0x50))[1] = x9;\n        w8 = (uint32_t)*(int8_t*)(sp + 0xaf);\n        if (((w8 >> 31) & 1) != 0) {\n            __ZdlPv@stub(stack_98);\n        }\n        __ZNSt3__115basic_streambufIcNS_11char_traitsIcEEED2Ev@stub(x23 + 8);\n        x8 += 0x338;\n        __ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEED2Ev@stub(sp + 0x50, x8 + 8);\n        __ZNSt3__19basic_iosIcNS_11char_traitsIcEEED2Ev@stub(x23 + 0x70);\n    } else {\n        stack_173 = w21;\n        w22 = 1;\n    }\n    __asm(\"sxtw x24, w22\");\n    x8 = sp + 0x170;\n    x8 += x24;\n    x22 = x8 + 3;\n    __asm(\"sxtw x23, w21\");\n    _memcpy@stub(x22, x20, x23);\n    x8 = x23 + x24;\n    x25 = x8 + 1;\n    x24 = x8 + 3;\n    x0 = _calloc@stub(1, x24);\n    x21 = x0;\n    _memcpy@stub(x0, x26 + 2, x25);\n    *(void*)(x21 + x25) = wzr;\n    ((uint64_t*)(sp + 0x50))[0] = xzr; ((uint64_t*)(sp + 0x50))[1] = xzr;\n    stack_60 = xzr;\n    if (w25 == 0) {\n        x20 = 0;\n        ((uint64_t*)(sp + 8))[0] = xzr; ((uint64_t*)(sp + 8))[1] = xzr;\n        stack_18 = xzr;\nlabel_66328:\n        x0 = __Z14getXorCheckSumNSt3__16vectorIhNS_9allocatorIhEEEE(sp + 8);\n        x25 = x0;\n        x0 = stack_8;\n        if (x0 != 0) {\n            stack_10 = x0;\n            __ZdlPv@stub();\n        }\n        x26 = sp + 0x170;\n        *(void*)(x26 + x24) = w25;\n        x22 += x23;\n        x0 = _strlen@stub(sp + 0x15c);\n        x2 = x0;\n        _memcpy@stub(x22 + 1, sp + 0x15c, x2);\n        x8 = x22 + 3;\n        ((uint64_t*)(x19 + 8))[0] = xzr; ((uint64_t*)(x19 + 8))[1] = xzr;\n        *(void*)(x19) = xzr;\n        x22 = x8 - x26;\n        if (x22 == 0) {\nlabel_663a4:\n            _free@stub(x21);\n            if (x20 != 0) {\n                __ZdlPv@stub(x20);\n            }\n            x8 = var_60;\n            x9 = *(void*)(x9);\n            if (x9 != x8) {\n                ___stack_chk_fail@stub();\nlabel_663f4:\n                __ZNKSt3__16vectorIdNS_9allocatorIdEEE20__throw_length_errorB8ne190102Ev(sp + 0x50);\n                __debugbreak();\n            } else {\n                x20 = stack_40[0]; x19 = stack_40[1];\n                x22 = stack_30[0]; x21 = stack_30[1];\n                x24 = stack_20[0]; x23 = stack_20[1];\n                x26 = stack_10[0]; x25 = stack_10[1];\n                x28 = stack_0[0]; x27 = stack_0[1];\n                return x0;\n            }\n        } else {\n            if (((x22 >> 63) & 1) != 0) {\n                __ZNKSt3__16vectorIdNS_9allocatorIdEEE20__throw_length_errorB8ne190102Ev(x19);\n                __debugbreak();\n            } else {\n                x0 = __Znwm@stub(x22);\n                *(void*)(x19) = x0;\n                x23 = x0 + x22;\n                *(void*)(x19 + 16) = x23;\n                _memcpy@stub(x0, sp + 0x170, x22);\n                *(void*)(x19 + 8) = x23;\n                goto label_663a4;\n            }\n        }\n    } else {\n        if (((w25 >> 31) & 1) != 0) {\n            goto label_663f4;\n        } else {\n            x0 = __Znwm@stub(x25);\n            x20 = x0;\n            x8 = x0 + x25;\n            stack_50 = x0;\n            stack_60 = x8;\n            _memcpy@stub(x0, x21, x25);\n            ((uint64_t*)(sp + 16))[0] = xzr; ((uint64_t*)(sp + 16))[1] = xzr;\n            stack_8 = xzr;\n            x0 = __Znwm@stub(x25);\n            x26 = x0 + x25;\n            stack_8 = x0;\n            stack_18 = x26;\n            _memcpy@stub(x0, x20, x25);\n            stack_10 = x26;\n            goto label_66328;\n        }\n    }\n}\n",
+    "signature": "int64_t __ZN11Cb21Printer14packageCommandEPhS0_i(int64_t x1, int64_t x2, int64_t x3)",
+    "strings": [],
+    "structured": false
+  },
+  "summary": "Pseudo-C for __ZN11Cb21Printer14packageCommandEPhS0_i (262 lines, partly unstructured). Deep mode was on but Ghidra wasn't used (Ghidra couldn't open this program), so this is the built-in decompiler's answer.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "register_level",
+      "message": "variables are machine registers and stack slots; types are not recovered"
+    },
+    {
+      "code": "calling_convention_assumed",
+      "message": "call arguments follow the usual arm64 convention and may be wrong for unusual functions"
+    },
+    {
+      "code": "conditions_from_flags",
+      "message": "branch conditions are rebuilt from the last compare and may be approximate"
+    },
+    {
+      "code": "unstructured_flow",
+      "message": "4 gotos remain where the control flow isn't a simple if/loop"
+    },
+    {
+      "code": "inline_asm",
+      "message": "12 instructions have no C rule and are shown as __asm(...)"
+    },
+    {
+      "code": "deep_engine_unavailable",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: this Ghidra has no decompiler program for this computer, which its public downloads leave out on macOS. Build it once by running `./gradlew buildNatives` in /Users/a/Library/Application Support/craft-anything/engines/ghidra/ghidra_12.2_PUBLIC/support/gradle). So this came from the built-in decompiler, which is less exact."
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x65f50"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

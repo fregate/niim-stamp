@@ -1,0 +1,84 @@
+{
+  "id": "ev_9f773b2168f3f4794449a4be32c39f4625b226afb0d8ed8dd34e516507287501",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "35145ee9a5e73e2e9498e101a9699474de9f93896942bab2c414050c38cf646d",
+    "name": "libjcPrinterSdk.dylib"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x1ccddc"
+  },
+  "result": {
+    "calls": [
+      "_objc_release@stub",
+      "_objc_retain@stub",
+      "_objc_sync_enter@stub",
+      "_objc_sync_exit@stub",
+      "sub_1d2280",
+      "sub_1d2c00",
+      "sub_1d2de0"
+    ],
+    "deep_engine_unavailable": {
+      "engine": "ghidra",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: this Ghidra has no decompiler program for this computer, which its public downloads leave out on macOS. Build it once by running `./gradlew buildNatives` in /Users/a/Library/Application Support/craft-anything/engines/ghidra/ghidra_12.2_PUBLIC/support/gradle).",
+      "reason": "open_failed",
+      "requested": true
+    },
+    "engine": "clean-room lifter (Deep mode fallback: Ghidra couldn't open this program)",
+    "entry": "0x1ccddc",
+    "function": "-[JCBleControl writeData:]",
+    "gotos": 2,
+    "inline_asm": 1,
+    "pseudo_code": "int64_t -[JCBleControl writeData:](int64_t x2)\n{\n    __asm(\"stp x22, x21, [sp, #-0x30]!\");\n    ((uint64_t*)(sp + 16))[0] = x20; ((uint64_t*)(sp + 16))[1] = x19;\n    ((uint64_t*)(sp + 0x20))[0] = x29; ((uint64_t*)(sp + 0x20))[1] = x30;\n    if (x2 == 0) {\nlabel_1cce10:\n        w22 = 0;\n        x0 = x22;\n        x20 = stack_10[0]; x19 = stack_10[1];\n        x22 = stack_0[0]; x21 = stack_0[1];\n        return x0;\n    } else {\n        x22 = x0;\n        w8 = *(uint8_t*)(x0 + 9);\n        if (((w8 >> 0) & 1) != 0) {\n            goto label_1cce10;\n        } else {\n            x20 = x2;\n            x0 = sub_1d2280(*(uint64_t*)0x219a50);\n            if (((w0 >> 0) & 1) == 0) {\n                _objc_sync_enter@stub(x22);\n                x0 = _objc_retain@stub(*(void*)(x22 + 0x28));\n                x19 = x0;\n                x0 = _objc_retain@stub(*(void*)(x22 + 0x20));\n                x21 = x0;\n                _objc_sync_exit@stub(x22);\n                w22 = 0;\n                if (x19 != 0) {\n                    if (x21 != 0) {\n                        x0 = sub_1d2c00(x19);\n                        if (x0 != 2) {\n                            w22 = 0;\n                        } else {\n                            w22 = 1;\n                            sub_1d2de0(x19, x1, x20, x21, 1);\n                        }\n                    }\n                }\n                _objc_release@stub(x21);\n                _objc_release@stub(x19);\n                x0 = x22;\n                x20 = stack_10[0]; x19 = stack_10[1];\n                x22 = stack_0[0]; x21 = stack_0[1];\n                return x0;\n            } else {\n                goto label_1cce10;\n            }\n        }\n    }\n}\n",
+    "signature": "int64_t -[JCBleControl writeData:](int64_t x2)",
+    "strings": [],
+    "structured": false
+  },
+  "summary": "Pseudo-C for -[JCBleControl writeData:] (51 lines, partly unstructured). Deep mode was on but Ghidra wasn't used (Ghidra couldn't open this program), so this is the built-in decompiler's answer.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "register_level",
+      "message": "variables are machine registers and stack slots; types are not recovered"
+    },
+    {
+      "code": "calling_convention_assumed",
+      "message": "call arguments follow the usual arm64 convention and may be wrong for unusual functions"
+    },
+    {
+      "code": "conditions_from_flags",
+      "message": "branch conditions are rebuilt from the last compare and may be approximate"
+    },
+    {
+      "code": "unstructured_flow",
+      "message": "2 gotos remain where the control flow isn't a simple if/loop"
+    },
+    {
+      "code": "inline_asm",
+      "message": "1 instructions have no C rule and are shown as __asm(...)"
+    },
+    {
+      "code": "deep_engine_unavailable",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: this Ghidra has no decompiler program for this computer, which its public downloads leave out on macOS. Build it once by running `./gradlew buildNatives` in /Users/a/Library/Application Support/craft-anything/engines/ghidra/ghidra_12.2_PUBLIC/support/gradle). So this came from the built-in decompiler, which is less exact."
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x1ccddc"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "values": [
+    {
+      "group": "Bluetooth",
+      "name": "write without response",
+      "value": 1,
+      "source": "function 0x1ccddc"
+    },
+    {
+      "group": "Bluetooth",
+      "name": "connected state",
+      "value": 2,
+      "source": "function 0x1ccddc"
+    },
+    {
+      "group": "Bluetooth",
+      "name": "service UUIDs",
+      "value": "E7810A71-73AE-499D-8C15-FAA9AEF0C3F2 0000E0FF-3C17-D293-8E48-14FE2E4DA212 49535343-FE7D-4AE5-8FA9-9FAFD205E455",
+      "source": "function 0x1cd528 / strings 0x200b15–0x200b5f"
+    },
+    {
+      "group": "Bluetooth",
+      "name": "characteristics",
+      "value": "BEF8D6C9-9C21-4C9E-B632-BD58C1009F9F FFE1 49535343-8841-43F4-A8D4-ECBE34729BB3",
+      "source": "function 0x1cd528 / strings 0x200b84–0x200bae"
+    },
+    {
+      "group": "Bluetooth",
+      "name": "connect",
+      "value": "03 + C1 01 01",
+      "source": "function 0xb4c98"
+    },
+    {
+      "group": "Bluetooth",
+      "name": "scan",
+      "value": 9,
+      "estimated": true,
+      "unit": "s"
+    },
+    {
+      "group": "Bluetooth",
+      "name": "row pacing",
+      "value": 10,
+      "estimated": true,
+      "unit": "ms"
+    },
+    {
+      "group": "Packet",
+      "name": "header",
+      "value": "55 55",
+      "source": "function 0xb469c"
+    },
+    {
+      "group": "Packet",
+      "name": "tail",
+      "value": "AA AA",
+      "source": "function 0xb469c"
+    },
+    {
+      "group": "Packet",
+      "name": "payload limit",
+      "value": 255,
+      "source": "function 0xb469c",
+      "unit": "bytes"
+    },
+    {
+      "group": "Packet",
+      "name": "checksum",
+      "value": "XOR(command,length,data)",
+      "source": "function 0x1be0a0 + 0xb469c"
+    },
+    {
+      "group": "Packet",
+      "name": "density",
+      "value": "0x21",
+      "source": "function 0xb908c"
+    },
+    {
+      "group": "Packet",
+      "name": "media",
+      "value": "0x23",
+      "source": "function 0xba780"
+    },
+    {
+      "group": "Packet",
+      "name": "start",
+      "value": "0x01",
+      "source": "function 0xb52a0"
+    },
+    {
+      "group": "Packet",
+      "name": "page",
+      "value": "0x03",
+      "source": "function 0xb59a8"
+    },
+    {
+      "group": "Packet",
+      "name": "size",
+      "value": "0x13",
+      "source": "function 0xb6208"
+    },
+    {
+      "group": "Packet",
+      "name": "blank",
+      "value": "0x84",
+      "source": "function 0xbfb3c"
+    },
+    {
+      "group": "Packet",
+      "name": "bitmap",
+      "value": "0x85",
+      "source": "function 0xbfb3c"
+    },
+    {
+      "group": "Packet",
+      "name": "pageEnd",
+      "value": "0xE3",
+      "source": "function 0xc4714"
+    },
+    {
+      "group": "Packet",
+      "name": "status",
+      "value": "0xA3",
+      "source": "function 0xce708"
+    },
+    {
+      "group": "Packet",
+      "name": "end",
+      "value": "0xF3",
+      "source": "function 0xc4eec"
+    },
+    {
+      "group": "Packet",
+      "name": "bitmap data",
+      "value": "row BE16, three counts, repeat, MSB first bits",
+      "source": "function 0x1beb8c + 0x1bf77c and https://github.com/MultiMote/niimbluelib/blob/main/src/packets/packet_generator.ts"
+    },
+    {
+      "group": "Packet",
+      "name": "counts",
+      "value": "floor(head pixels / 24) bytes per part, else 0 low high",
+      "source": "https://github.com/MultiMote/niimbluelib/blob/main/src/utils/utils.ts"
+    },
+    {
+      "group": "Packet",
+      "name": "media ids",
+      "value": "1 gaps, 2 mark, 3 continuous, 5 transparent",
+      "source": "https://github.com/MultiMote/niimbluelib/blob/main/src/packets/enumerations.ts"
+    },
+    {
+      "group": "Packet",
+      "name": "reply ids",
+      "value": "C2 31 33 02 30 04 14 16 E4 B3 F4 / error DB",
+      "source": "https://github.com/MultiMote/niimbluelib/blob/main/src/packets/commands.ts"
+    },
+    {
+      "group": "Print",
+      "name": "B1 start/size",
+      "value": "7/6 bytes",
+      "source": "https://printers.niim.blue/interfacing/print-tasks/"
+    },
+    {
+      "group": "Print",
+      "name": "B21 V1 start/size",
+      "value": "1/4 bytes, 86 every 200 rows",
+      "source": "https://printers.niim.blue/interfacing/print-tasks/"
+    },
+    {
+      "group": "Print",
+      "name": "D11/D110 start/size",
+      "value": "1/4 bytes, 20 clear, 15 quantity",
+      "source": "https://printers.niim.blue/interfacing/print-tasks/"
+    },
+    {
+      "group": "Print",
+      "name": "V3 start/size",
+      "value": "2/6 bytes",
+      "source": "function 0xb52a0 + 0xb6208"
+    },
+    {
+      "group": "Print",
+      "name": "resolution",
+      "value": 203,
+      "source": "https://github.com/MultiMote/niimbluelib/blob/main/src/printer_models.ts",
+      "unit": "dpi"
+    },
+    {
+      "group": "Print",
+      "name": "width B",
+      "value": 384,
+      "estimated": true,
+      "unit": "dots"
+    },
+    {
+      "group": "Print",
+      "name": "width D",
+      "value": 96,
+      "estimated": true,
+      "unit": "dots"
+    },
+    {
+      "group": "Print",
+      "name": "density B",
+      "value": "1–5, default 3",
+      "source": "https://github.com/MultiMote/niimbluelib/blob/main/src/printer_models.ts"
+    },
+    {
+      "group": "Print",
+      "name": "threshold",
+      "value": 150,
+      "estimated": true
+    },
+    {
+      "group": "Print",
+      "name": "label",
+      "value": "48 × 30 mm",
+      "estimated": true
+    },
+    {
+      "group": "Print",
+      "name": "raster",
+      "value": "round(mm × 203 / 25.4), width rounded up to 8, limited to head",
+      "estimated": true
+    },
+    {
+      "group": "Gallery",
+      "name": "categories",
+      "value": "/materialIndCat/list",
+      "source": "App string 0x168d040"
+    },
+    {
+      "group": "Gallery",
+      "name": "materials",
+      "value": "/materialLib/page",
+      "source": "App string 0x1652f60"
+    },
+    {
+      "group": "Gallery",
+      "name": "templates",
+      "value": "/industryTemplate/page",
+      "source": "App string 0x16aa1d0"
+    },
+    {
+      "name": "notify / write flags",
+      "value": "0x10 / 0x04",
+      "group": "Bluetooth",
+      "source": "function 0x1cd528, instructions 0x1cd780–0x1cd79c"
+    },
+    {
+      "name": "initial read when supported",
+      "value": true,
+      "group": "Bluetooth",
+      "source": "function 0x1cd528, instruction 0x1cd6f0"
+    },
+    {
+      "name": "model query and reply",
+      "value": "40 08 / 48",
+      "group": "Bluetooth",
+      "source": "https://github.com/MultiMote/niimbluelib/blob/main/src/packets/commands.ts and enumerations.ts"
+    },
+    {
+      "name": "basic status and reply",
+      "value": "DC 02 / DE",
+      "group": "Bluetooth",
+      "source": "https://github.com/MultiMote/niimbluelib/blob/main/src/packets/commands.ts and enumerations.ts"
+    },
+    {
+      "name": "connection response timeout (ms)",
+      "value": 2000,
+      "group": "Bluetooth",
+      "estimated": true
+    },
+    {
+      "name": "retry without prefix",
+      "value": true,
+      "group": "Bluetooth",
+      "estimated": true
+    },
+    {
+      "name": "discovery limit (s)",
+      "value": 18,
+      "group": "Bluetooth",
+      "estimated": true
+    },
+    {
+      "name": "handshake limit (s)",
+      "value": 12,
+      "group": "Bluetooth",
+      "estimated": true
+    },
+    {
+      "group": "USB",
+      "name": "speed",
+      "value": 230400,
+      "source": "function 0x1c8ac0 and 0x15db88",
+      "unit": "baud"
+    },
+    {
+      "group": "USB",
+      "name": "data bits",
+      "value": 8,
+      "source": "function 0x1c8ac0"
+    },
+    {
+      "group": "USB",
+      "name": "parity",
+      "value": "none",
+      "source": "function 0x1c8ac0"
+    },
+    {
+      "group": "USB",
+      "name": "stop bits",
+      "value": 1,
+      "source": "function 0x1c8ac0"
+    },
+    {
+      "group": "USB",
+      "name": "flow control",
+      "value": "none",
+      "source": "function 0x1c8ac0"
+    },
+    {
+      "group": "USB",
+      "name": "connect",
+      "value": "03 + C1 01 01",
+      "source": "function 0x15e1bc"
+    },
+    {
+      "group": "USB",
+      "name": "port refresh",
+      "value": 1,
+      "estimated": true,
+      "unit": "s"
+    }
+  ]
+}

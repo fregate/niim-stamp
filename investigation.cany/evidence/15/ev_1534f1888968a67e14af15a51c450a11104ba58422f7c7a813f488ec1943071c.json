@@ -1,0 +1,95 @@
+{
+  "id": "ev_1534f1888968a67e14af15a51c450a11104ba58422f7c7a813f488ec1943071c",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "c4190bc04b880917440e1c948b894b2778a41ebea4254a953988c2c061fdb53c",
+    "name": "App"
+  },
+  "operation": "native_functions_list",
+  "params": {
+    "limit": 5,
+    "offset": 0
+  },
+  "result": {
+    "functions": [
+      {
+        "address": "0x440",
+        "blocks": 1,
+        "found_by": "symbol",
+        "instructions": 1,
+        "name": "_kDartVmSnapshotInstructions",
+        "name_source": "symbol",
+        "size": 4,
+        "thunk_of": null
+      },
+      {
+        "address": "0x4c0",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 3,
+        "name": "sub_4c0",
+        "name_source": "generated",
+        "size": 12,
+        "thunk_of": null
+      },
+      {
+        "address": "0x4cc",
+        "blocks": 1,
+        "found_by": "function_starts",
+        "instructions": 13,
+        "name": "sub_4cc",
+        "name_source": "generated",
+        "size": 52,
+        "thunk_of": null
+      },
+      {
+        "address": "0x500",
+        "blocks": 10,
+        "found_by": "function_starts",
+        "instructions": 72,
+        "name": "sub_500",
+        "name_source": "generated",
+        "size": 288,
+        "thunk_of": null
+      },
+      {
+        "address": "0x620",
+        "blocks": 3,
+        "found_by": "function_starts",
+        "instructions": 27,
+        "name": "sub_620",
+        "name_source": "generated",
+        "size": 108,
+        "thunk_of": null
+      }
+    ],
+    "total": 48685
+  },
+  "summary": "48685 functions (showing 5).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "indirect_jumps_unresolved",
+      "message": "3572 indirect jumps could not be resolved; code they reach may be missing"
+    },
+    {
+      "code": "static_analysis_only",
+      "message": "functions reached only through computed pointers or at run time may be missing; absence is not proof"
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 5,
+    "total": 48685,
+    "next_offset": 5
+  },
+  "locations": [],
+  "links": []
+}

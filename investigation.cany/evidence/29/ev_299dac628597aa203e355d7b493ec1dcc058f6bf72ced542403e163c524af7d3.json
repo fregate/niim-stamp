@@ -1,0 +1,104 @@
+{
+  "id": "ev_299dac628597aa203e355d7b493ec1dcc058f6bf72ced542403e163c524af7d3",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "35145ee9a5e73e2e9498e101a9699474de9f93896942bab2c414050c38cf646d",
+    "name": "libjcPrinterSdk.dylib"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x15e1bc"
+  },
+  "result": {
+    "calls": [
+      "__ZN12cPrinter_Old21jcUSBPrintSendCommandENSt3__16vectorIhNS0_9allocatorIhEEEEPhiii",
+      "__ZN6google10LogMessage6streamEv@stub",
+      "__ZN6google10LogMessageC1EPKcii@stub",
+      "__ZN6google10LogMessageD1Ev@stub",
+      "__ZNKSt3__16locale9use_facetERNS0_2idE@stub",
+      "__ZNKSt3__16vectorIdNS_9allocatorIdEEE20__throw_length_errorB8ne190102Ev",
+      "__ZNKSt3__18ios_base6getlocEv@stub",
+      "__ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE3putEc@stub",
+      "__ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE5flushEv@stub",
+      "__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m",
+      "__ZNSt3__16localeD1Ev@stub",
+      "__ZNSt3__16vectorIhNS_9allocatorIhEEE6insertENS_11__wrap_iterIPKhEEOh",
+      "__ZdlPv@stub",
+      "__Znwm@stub",
+      "_calloc@stub",
+      "_free@stub",
+      "_memcpy@stub",
+      "x8",
+      "x9"
+    ],
+    "deep_engine_unavailable": {
+      "engine": "ghidra",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: this Ghidra has no decompiler program for this computer, which its public downloads leave out on macOS. Build it once by running `./gradlew buildNatives` in /Users/a/Library/Application Support/craft-anything/engines/ghidra/ghidra_12.2_PUBLIC/support/gradle).",
+      "reason": "open_failed",
+      "requested": true
+    },
+    "engine": "clean-room lifter (Deep mode fallback: Ghidra couldn't open this program)",
+    "entry": "0x15e1bc",
+    "function": "__ZN12cPrinter_Old15jcUSBSetConnectEv",
+    "gotos": 23,
+    "inline_asm": 2,
+    "pseudo_code": "int64_t __ZN12cPrinter_Old15jcUSBSetConnectEv(int64_t x0)\n{\n    ((uint64_t*)(sp + 0xa0))[0] = x24; ((uint64_t*)(sp + 0xa0))[1] = x23;\n    ((uint64_t*)(sp + 0xb0))[0] = x22; ((uint64_t*)(sp + 0xb0))[1] = x21;\n    ((uint64_t*)(sp + 0xc0))[0] = x20; ((uint64_t*)(sp + 0xc0))[1] = x19;\n    ((uint64_t*)(sp + 0xd0))[0] = x29; ((uint64_t*)(sp + 0xd0))[1] = x30;\n    x19 = x0;\n    var_3a = wzr;\n    w8 = 0x1c1;\n    var_3c = w8;\n    w8 = 1;\n    var_3d = w8;\n    ((uint64_t*)(x29 - 0x60))[0] = xzr; ((uint64_t*)(x29 - 0x60))[1] = xzr;\n    var_50 = xzr;\n    x8 = *(void*)(x0);\n    x9 = *(void*)(x8 + 0x218);\n    x8 = sp + 0x50;\n    (*x9)(x0, x29 - 0x3c, x29 - 0x3d, 1);\n    x8 = stack_60;\n    0 = stack_50;\n    var_60 = 0;\n    var_50 = x8;\n    __asm(\"fmov x1, d0\");\n    w8 = 3;\n    stack_50 = w8;\n    __ZNSt3__16vectorIhNS_9allocatorIhEEE6insertENS_11__wrap_iterIPKhEEOh(x29 - 0x60, x1, sp + 0x50);\n    x0 = _calloc@stub(1, 0x200);\n    x20 = x0;\n    ((uint64_t*)(sp + 0x40))[0] = xzr; ((uint64_t*)(sp + 0x40))[1] = xzr;\n    stack_38 = xzr;\n    x21 = var_60[0]; x8 = var_60[1];\n    x22 = x8 - x21;\n    if (x22 == 0) {\nlabel_15e284:\n        x0 = __ZN12cPrinter_Old21jcUSBPrintSendCommandENSt3__16vectorIhNS0_9allocatorIhEEEEPhiii(x19, sp + 0x38, x20, 0x100, 0x32, 2);\n        x21 = x0;\n        x0 = stack_38;\n        if (x0 != 0) {\n            stack_40 = x0;\n            __ZdlPv@stub();\n        }\n        if (w21 == 4) {\nlabel_15e444:\n            __ZN6google10LogMessageC1EPKcii@stub(sp + 0x50, \"/Users/niimbot/Desktop/pcSdk2026/pc-sdk/sdk_pc/src/printer/cPrinter_old.cpp\", 0x8a0, 2);\n            __ZN6google10LogMessage6streamEv@stub(sp + 0x50);\n            __ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(x0, \"[ERROR]:\", 8);\n            __ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(x0, \"jcUSBSetConnect\", 15);\n            x21 = \"disconnect\";\n            x0 = __ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(x0, x21, 10);\n            x22 = x0;\n            x8 = *(void*)(x0);\n            x9 = *(void*)(x8 - 0x18);\n            x8 = x29 - 0x38;\n            x0 += x9;\n            __ZNKSt3__18ios_base6getlocEv@stub();\n            x0 = __ZNKSt3__16locale9use_facetERNS0_2idE@stub(x29 - 0x38);\n            x8 = *(void*)(x0);\n            x8 = *(void*)(x8 + 0x38);\n            x0 = (*x8)(x0, 10);\n            x23 = x0;\n            __ZNSt3__16localeD1Ev@stub(x29 - 0x38);\n            __ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE3putEc@stub(x22, x23);\n            __ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE5flushEv@stub(x22);\n            __ZN6google10LogMessageD1Ev@stub(sp + 0x50);\n            w8 = 10;\n            stack_37 = w8;\n            w8 = 0x7463;\n            stack_28 = w8;\n            x8 = *(uint64_t*)0x1fe854;\n            stack_20 = x8;\n            stack_2a = wzr;\n            x8 = *(void*)(x19);\n            x8 = *(void*)(x8 + 0x130);\n            (*x8)(x19, 0, -4, sp + 0x20);\n            w8 = (uint32_t)*(int8_t*)(sp + 0x37);\n            if (((w8 >> 31) & 1) != 0) {\n                __ZdlPv@stub(stack_20);\n            }\nlabel_15e5e4:\n            _free@stub(x20);\nlabel_15e5ec:\n            w19 = 0;\n            x0 = var_60;\n            if (x0 != 0) {\nlabel_15e5f8:\n                var_58 = x0;\n                __ZdlPv@stub();\n            }\nlabel_15e600:\n            x0 = x19;\n            x20 = stack_c0[0]; x19 = stack_c0[1];\n            x22 = stack_b0[0]; x21 = stack_b0[1];\n            x24 = stack_a0[0]; x23 = stack_a0[1];\n            return x0;\n        } else {\n            if (w21 == 2) {\nlabel_15e2ec:\n                _free@stub(x20);\nlabel_15e2f4:\n                x0 = _calloc@stub(1, 0x200);\n                x20 = x0;\n                ((uint64_t*)(sp + 0x40))[0] = xzr; ((uint64_t*)(sp + 0x40))[1] = xzr;\n                stack_38 = xzr;\n                x21 = var_60[0]; x8 = var_60[1];\n                x22 = x8 - x21;\n                if (x22 == 0) {\nlabel_15e340:\n                    x0 = __ZN12cPrinter_Old21jcUSBPrintSendCommandENSt3__16vectorIhNS0_9allocatorIhEEEEPhiii(x19, sp + 0x38, x20, 0x100, 0x32, 2);\n                    x21 = x0;\n                    x0 = stack_38;\n                    if (x0 != 0) {\n                        stack_40 = x0;\n                        __ZdlPv@stub();\n                    }\n                    if (w21 == 1) {\nlabel_15e544:\n                        __ZN6google10LogMessageC1EPKcii@stub(sp + 0x50, \"/Users/niimbot/Desktop/pcSdk2026/pc-sdk/sdk_pc/src/printer/cPrinter_old.cpp\", 0x89a, 2);\n                        __ZN6google10LogMessage6streamEv@stub(sp + 0x50);\n                        __ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(x0, \"[ERROR]:\", 8);\n                        x0 = __ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(x0, \"error:jcSetConnect->jcSetConnect error!\", 0x27);\n                        x19 = x0;\n                        x8 = *(void*)(x0);\n                        x9 = *(void*)(x8 - 0x18);\n                        x8 = x29 - 0x38;\n                        x0 += x9;\n                        __ZNKSt3__18ios_base6getlocEv@stub();\n                        x0 = __ZNKSt3__16locale9use_facetERNS0_2idE@stub(x29 - 0x38);\n                        x8 = *(void*)(x0);\n                        x8 = *(void*)(x8 + 0x38);\n                        x0 = (*x8)(x0, 10);\n                        x21 = x0;\n                        __ZNSt3__16localeD1Ev@stub(x29 - 0x38);\n                        __ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE3putEc@stub(x19, x21);\n                        __ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE5flushEv@stub(x19);\n                        __ZN6google10LogMessageD1Ev@stub(sp + 0x50);\n                        goto label_15e5e4;\n                    } else {\n                        if (w21 == 2) {\nlabel_15e3a8:\n                            _free@stub(x20);\nlabel_15e3b0:\n                            x0 = _calloc@stub(1, 0x200);\n                            x20 = x0;\n                            ((uint64_t*)(sp + 0x40))[0] = xzr; ((uint64_t*)(sp + 0x40))[1] = xzr;\n                            stack_38 = xzr;\n                            x21 = var_60[0]; x8 = var_60[1];\n                            x22 = x8 - x21;\n                            if (x22 == 0) {\nlabel_15e3fc:\n                                x0 = __ZN12cPrinter_Old21jcUSBPrintSendCommandENSt3__16vectorIhNS0_9allocatorIhEEEEPhiii(x19, sp + 0x38, x20, 0x100, 0x32, 2);\n                                x21 = x0;\n                                x0 = stack_38;\n                                if (x0 != 0) {\n                                    stack_40 = x0;\n                                    __ZdlPv@stub();\n                                }\n                                if (w21 == 1) {\n                                    goto label_15e544;\n                                } else {\n                                    if (w21 == 2) {\nlabel_15e650:\n                                        _free@stub(x20);\nlabel_15e658:\n                                        __ZN6google10LogMessageC1EPKcii@stub(sp + 0x50, \"/Users/niimbot/Desktop/pcSdk2026/pc-sdk/sdk_pc/src/printer/cPrinter_old.cpp\", 0x8ba, 2);\n                                        __ZN6google10LogMessage6streamEv@stub(sp + 0x50);\n                                        __ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(x0, \"[ERROR]:\", 8);\n                                        __ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(x0, \"jcUSBSetConnect\", 15);\n                                        __ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(x0, \"timeout!\", 8);\n                                        __ZN6google10LogMessageD1Ev@stub(sp + 0x50);\n                                        x0 = __Znwm@stub(0x28);\n                                        stack_8 = x0;\n                                        0 = *(uint64_t*)0x201170;\n                                        stack_10 = 0;\n                                        w8 = 0x2165;\n                                        *(void*)(x0 + 0x20) = w8;\n                                        x8 = \"printer command timeout or refuse!\";\n                                        0 = *(void*)(x8)[0]; 0 = *(void*)(x8)[1];\n                                        __asm(\"stp q0, q1, [x0]\");\n                                        *(void*)(x0 + 0x22) = wzr;\n                                        x8 = *(void*)(x19);\n                                        x8 = *(void*)(x8 + 0x130);\n                                        (*x8)(x19, 0, -5, sp + 8);\n                                        w8 = (uint32_t)*(int8_t*)(sp + 0x1f);\n                                        if (((w8 >> 31) & 1) == 0) {\n                                            goto label_15e5ec;\n                                        } else {\n                                            __ZdlPv@stub(stack_8);\n                                            w19 = 0;\n                                            x0 = var_60;\n                                            if (x0 != 0) {\n                                                goto label_15e5f8;\n                                            } else {\n                                            }\n                                        }\n                                    } else {\n                                        if (w21 != 4) {\n                                            w8 = *(uint8_t*)(x20 + 2);\n                                            if (w8 != 0xc2) {\n                                                goto label_15e658;\n                                            } else {\n                                                w8 = *(uint8_t*)(x20 + 4);\n                                                if (w8 == 0) {\n                                                    goto label_15e650;\n                                                } else {\n                                                    if (w8 >= 4 /* unsigned */) {\n                                                        goto label_15e658;\n                                                    } else {\nlabel_15e638:\n                                                        _free@stub(x20);\n                                                        w19 = 1;\n                                                        x0 = var_60;\n                                                        if (x0 != 0) {\n                                                            goto label_15e5f8;\n                                                        } else {\n                                                        }\n                                                    }\n                                                }\n                                            }\n                                        } else {\n                                            goto label_15e444;\n                                        }\n                                    }\n                                }\n                                goto label_15e600;\n                            } else {\n                                if (((x22 >> 63) & 1) != 0) {\n                                    __ZNKSt3__16vectorIdNS_9allocatorIdEEE20__throw_length_errorB8ne190102Ev(sp + 0x38);\n                                    __debugbreak();\n                                } else {\n                                    x0 = __Znwm@stub(x22);\n                                    ((uint64_t*)(sp + 0x38))[0] = x0; ((uint64_t*)(sp + 0x38))[1] = x0;\n                                    x23 = x0 + x22;\n                                    stack_48 = x23;\n                                    _memcpy@stub(x0, x21, x22);\n                                    stack_40 = x23;\n                                    goto label_15e3fc;\n                                }\n                            }\n                        } else {\n                            if (w21 == 4) {\n                                goto label_15e444;\n                            } else {\n                                w8 = *(uint8_t*)(x20 + 2);\n                                if (w8 != 0xc2) {\n                                    goto label_15e3b0;\n                                } else {\n                                    w8 = *(uint8_t*)(x20 + 4);\n                                    if (w8 == 0) {\n                                        goto label_15e3a8;\n                                    } else {\n                                        if (w8 >= 4 /* unsigned */) {\n                                            goto label_15e3b0;\n                                        } else {\n                                            goto label_15e638;\n                                        }\n                                    }\n                                }\n                            }\n                        }\n                    }\n                } else {\n                    if (((x22 >> 63) & 1) != 0) {\n                        __ZNKSt3__16vectorIdNS_9allocatorIdEEE20__throw_length_errorB8ne190102Ev(sp + 0x38);\n                        __debugbreak();\n                    } else {\n                        x0 = __Znwm@stub(x22);\n                        ((uint64_t*)(sp + 0x38))[0] = x0; ((uint64_t*)(sp + 0x38))[1] = x0;\n                        x23 = x0 + x22;\n                        stack_48 = x23;\n                        _memcpy@stub(x0, x21, x22);\n                        stack_40 = x23;\n                        goto label_15e340;\n                    }\n                }\n            } else {\n                if (w21 == 1) {\n                    goto label_15e544;\n                } else {\n                    w8 = *(uint8_t*)(x20 + 2);\n                    if (w8 != 0xc2) {\n                        goto label_15e2f4;\n                    } else {\n                        w8 = *(uint8_t*)(x20 + 4);\n                        if (w8 == 0) {\n                            goto label_15e2ec;\n                        } else {\n                            if (w8 > 3 /* unsigned */) {\n                                goto label_15e2f4;\n                            } else {\n                                goto label_15e638;\n                            }\n                        }\n                    }\n                }\n            }\n        }\n    } else {\n        if (((x22 >> 63) & 1) != 0) {\n            __ZNKSt3__16vectorIdNS_9allocatorIdEEE20__throw_length_errorB8ne190102Ev(sp + 0x38);\n            __debugbreak();\n        } else {\n            x0 = __Znwm@stub(x22);\n            ((uint64_t*)(sp + 0x38))[0] = x0; ((uint64_t*)(sp + 0x38))[1] = x0;\n            x23 = x0 + x22;\n            stack_48 = x23;\n            _memcpy@stub(x0, x21, x22);\n            stack_40 = x23;\n            goto label_15e284;\n        }\n    }\n}\n",
+    "signature": "int64_t __ZN12cPrinter_Old15jcUSBSetConnectEv(int64_t x0)",
+    "strings": [
+      "/Users/niimbot/Desktop/pcSdk2026/pc-sdk/sdk_pc/src/printer/cPrinter_old.cpp",
+      "[ERROR]:",
+      "jcUSBSetConnect",
+      "disconnect",
+      "error:jcSetConnect->jcSetConnect error!",
+      "timeout!",
+      "printer command timeout or refuse!"
+    ],
+    "structured": false
+  },
+  "summary": "Pseudo-C for __ZN12cPrinter_Old15jcUSBSetConnectEv (311 lines, partly unstructured). Deep mode was on but Ghidra wasn't used (Ghidra couldn't open this program), so this is the built-in decompiler's answer.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "register_level",
+      "message": "variables are machine registers and stack slots; types are not recovered"
+    },
+    {
+      "code": "calling_convention_assumed",
+      "message": "call arguments follow the usual arm64 convention and may be wrong for unusual functions"
+    },
+    {
+      "code": "conditions_from_flags",
+      "message": "branch conditions are rebuilt from the last compare and may be approximate"
+    },
+    {
+      "code": "unstructured_flow",
+      "message": "23 gotos remain where the control flow isn't a simple if/loop"
+    },
+    {
+      "code": "inline_asm",
+      "message": "2 instructions have no C rule and are shown as __asm(...)"
+    },
+    {
+      "code": "deep_engine_unavailable",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: this Ghidra has no decompiler program for this computer, which its public downloads leave out on macOS. Build it once by running `./gradlew buildNatives` in /Users/a/Library/Application Support/craft-anything/engines/ghidra/ghidra_12.2_PUBLIC/support/gradle). So this came from the built-in decompiler, which is less exact."
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x15e1bc"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

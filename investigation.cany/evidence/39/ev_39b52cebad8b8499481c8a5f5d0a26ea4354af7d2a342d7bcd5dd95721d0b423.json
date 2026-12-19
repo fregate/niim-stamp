@@ -1,0 +1,56 @@
+{
+  "id": "ev_39b52cebad8b8499481c8a5f5d0a26ea4354af7d2a342d7bcd5dd95721d0b423",
+  "subject": {
+    "kind": "plist",
+    "sha256": "e48c6e939749923596fdfe531041e784e2f2b31d7ed9613b3f143864acf7642f",
+    "name": "Info.plist"
+  },
+  "operation": "apple_plist_show",
+  "params": {
+    "path": "/Users/a/workspace/self/nimbot/app/Оттиск — печать из буфера.workflow/Contents/Info.plist"
+  },
+  "result": {
+    "format": "xml",
+    "keyed_archive": false,
+    "path": "/Users/a/workspace/self/nimbot/app/Оттиск — печать из буфера.workflow/Contents/Info.plist",
+    "plist": {
+      "NSServices": [
+        {
+          "NSMenuItem": {
+            "default": "Оттиск — печать из буфера"
+          },
+          "NSMessage": "runWorkflowAsService",
+          "NSRequiredContext": {},
+          "NSReturnTypes": [],
+          "NSSendTypes": []
+        }
+      ]
+    },
+    "source": "file",
+    "top_level_keys": [
+      "NSServices"
+    ]
+  },
+  "summary": "Info.plist (xml plist) with 1 top-level key(s).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "/Users/a/workspace/self/nimbot/app/Оттиск — печать из буфера.workflow/Contents/Info.plist"
+    }
+  ],
+  "links": []
+}

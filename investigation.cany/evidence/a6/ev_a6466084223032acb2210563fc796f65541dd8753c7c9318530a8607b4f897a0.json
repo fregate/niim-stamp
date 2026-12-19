@@ -1,0 +1,85 @@
+{
+  "id": "ev_a6466084223032acb2210563fc796f65541dd8753c7c9318530a8607b4f897a0",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "35145ee9a5e73e2e9498e101a9699474de9f93896942bab2c414050c38cf646d",
+    "name": "libjcPrinterSdk.dylib"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x1c8420"
+  },
+  "result": {
+    "calls": [
+      "__ZN6serial6Serial10setTimeoutERNS_7TimeoutE",
+      "__ZN6serial6Serial4readEm",
+      "__ZNSt3__15mutex4lockEv@stub",
+      "__ZNSt3__15mutex6unlockEv@stub",
+      "__ZdlPv@stub",
+      "_memcpy@stub"
+    ],
+    "deep_engine_unavailable": {
+      "engine": "ghidra",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: this Ghidra has no decompiler program for this computer, which its public downloads leave out on macOS. Build it once by running `./gradlew buildNatives` in /Users/a/Library/Application Support/craft-anything/engines/ghidra/ghidra_12.2_PUBLIC/support/gradle).",
+      "reason": "open_failed",
+      "requested": true
+    },
+    "engine": "clean-room lifter (Deep mode fallback: Ghidra couldn't open this program)",
+    "entry": "0x1c8420",
+    "function": "__ZN23SerialPortCommunication8readDataEPhi",
+    "gotos": 3,
+    "inline_asm": 2,
+    "pseudo_code": "int64_t __ZN23SerialPortCommunication8readDataEPhi(int64_t x1)\n{\n    ((uint64_t*)(sp + 0x70))[0] = x26; ((uint64_t*)(sp + 0x70))[1] = x25;\n    ((uint64_t*)(sp + 0x80))[0] = x24; ((uint64_t*)(sp + 0x80))[1] = x23;\n    ((uint64_t*)(sp + 0x90))[0] = x22; ((uint64_t*)(sp + 0x90))[1] = x21;\n    ((uint64_t*)(sp + 0xa0))[0] = x20; ((uint64_t*)(sp + 0xa0))[1] = x19;\n    ((uint64_t*)(sp + 0xb0))[0] = x29; ((uint64_t*)(sp + 0xb0))[1] = x30;\n    if (x1 == 0) {\n        w23 = -1;\n    } else {\n        x20 = x1;\n        x19 = x0;\n        stack_47 = wzr;\n        stack_30 = wzr;\n        __asm(\"sxtw x21, w2\");\n        w25 = 3;\n        x22 = \"port: 121\";\n        0 = *(uint64_t*)0x2018e0;\n        stack_0 = 0;\n        __ZNSt3__15mutex4lockEv@stub(x19 + 0x28);\n        x0 = *(void*)(x19 + 0x20);\n        if (x0 == 0) {\n            w23 = -1;\n        } else {\n            w23 = 0;\n            while (true) {\n                x8 = sp + 0x18;\n                __ZN6serial6Serial4readEm(x0, x21);\n                w8 = (uint32_t)*(int8_t*)(sp + 0x47);\n                if (((w8 >> 31) & 1) != 0) {\n                    __ZdlPv@stub(stack_30);\n                    x8 = stack_28;\n                    stack_40 = x8;\n                    0 = stack_18;\n                    stack_30 = 0;\n                    w24 = (uint32_t)*(int8_t*)(sp + 0x47);\n                    if (((w24 >> 31) & 1) == 0) {\nlabel_1c84ac:\n                        if (w24 == 0) {\n                            break;\n                        } else {\n                            __asm(\"sxtw x8, w24\");\n                            x1 = sp + 0x30;\nlabel_1c84f0:\n                            _memcpy@stub(x20 + (uint32_t)w23, x1, x8 & 0x7fffffff);\n                            x0 = *(void*)(x19 + 0x20);\n                            0 = stack_0;\n                            stack_50 = 0;\n                            stack_60 = wzr;\n                            __ZN6serial6Serial10setTimeoutERNS_7TimeoutE(x0, sp + 0x50);\n                            w23 = w24 + w23;\n                            x0 = *(void*)(x19 + 0x20);\n                            continue;\n                        }\n                        break;\n                    } else {\nlabel_1c84dc:\n                        x8 = stack_38;\n                        if (w8 <= 0) {\n                            break;\n                        } else {\n                            x1 = stack_30;\n                            x24 = x8;\n                            goto label_1c84f0;\n                        }\n                        break;\n                    }\n                    break;\n                } else {\n                    x8 = stack_28;\n                    stack_40 = x8;\n                    0 = stack_18;\n                    stack_30 = 0;\n                    w24 = (uint32_t)*(int8_t*)(sp + 0x47);\n                    if (((w24 >> 31) & 1) != 0) {\n                        goto label_1c84dc;\n                    } else {\n                        goto label_1c84ac;\n                    }\n                    break;\n                }\n                break;\n            }\n        }\n        __ZNSt3__15mutex6unlockEv@stub(x19 + 0x28);\n        w8 = (uint32_t)*(int8_t*)(sp + 0x47);\n        if (((w8 >> 31) & 1) != 0) {\n            __ZdlPv@stub(stack_30);\n        }\n    }\n    x0 = x23;\n    x20 = stack_a0[0]; x19 = stack_a0[1];\n    x22 = stack_90[0]; x21 = stack_90[1];\n    x24 = stack_80[0]; x23 = stack_80[1];\n    x26 = stack_70[0]; x25 = stack_70[1];\n    return x0;\n}\n",
+    "signature": "int64_t __ZN23SerialPortCommunication8readDataEPhi(int64_t x1)",
+    "strings": [
+      "port: 121"
+    ],
+    "structured": false
+  },
+  "summary": "Pseudo-C for __ZN23SerialPortCommunication8readDataEPhi (97 lines, partly unstructured). Deep mode was on but Ghidra wasn't used (Ghidra couldn't open this program), so this is the built-in decompiler's answer.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "register_level",
+      "message": "variables are machine registers and stack slots; types are not recovered"
+    },
+    {
+      "code": "calling_convention_assumed",
+      "message": "call arguments follow the usual arm64 convention and may be wrong for unusual functions"
+    },
+    {
+      "code": "conditions_from_flags",
+      "message": "branch conditions are rebuilt from the last compare and may be approximate"
+    },
+    {
+      "code": "unstructured_flow",
+      "message": "3 gotos remain where the control flow isn't a simple if/loop"
+    },
+    {
+      "code": "inline_asm",
+      "message": "2 instructions have no C rule and are shown as __asm(...)"
+    },
+    {
+      "code": "deep_engine_unavailable",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: this Ghidra has no decompiler program for this computer, which its public downloads leave out on macOS. Build it once by running `./gradlew buildNatives` in /Users/a/Library/Application Support/craft-anything/engines/ghidra/ghidra_12.2_PUBLIC/support/gradle). So this came from the built-in decompiler, which is less exact."
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x1c8420"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

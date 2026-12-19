@@ -1,0 +1,139 @@
+{
+  "id": "ev_93d3422b2680160cb16f23a6743ac962b5a6f4d041b1a6c09055edfb8e9ad1b5",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "c4190bc04b880917440e1c948b894b2778a41ebea4254a953988c2c061fdb53c",
+    "name": "App"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 200,
+    "mode": "regex",
+    "offset": 0,
+    "pattern": "^/(material|icon|picture|industryTemplate)|MaterialCache"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x138d740",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/industryTemplate/template/"
+      },
+      {
+        "address": "0x13c3250",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/industryTemplate/search"
+      },
+      {
+        "address": "0x13f6c50",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/industryTemplate/categories"
+      },
+      {
+        "address": "0x1461a80",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/material-border-indcat/list"
+      },
+      {
+        "address": "0x159d280",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/materialLib/get/vip-ids"
+      },
+      {
+        "address": "0x15c0270",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/industryTemplate/report-scene"
+      },
+      {
+        "address": "0x15e42d0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/material-borders/vip-ids"
+      },
+      {
+        "address": "0x15f61c0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/material-borders/page"
+      },
+      {
+        "address": "0x1652f60",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/materialLib/page"
+      },
+      {
+        "address": "0x168d040",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/materialIndCat/list"
+      },
+      {
+        "address": "0x169c360",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/industryTemplate/sizes"
+      },
+      {
+        "address": "0x16aa1d0",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": "__const",
+        "text": "/industryTemplate/page"
+      }
+    ],
+    "total": 12
+  },
+  "summary": "12 strings match \"^/(material|icon|picture|industryTemplate)|MaterialCache\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 12,
+    "total": 12
+  },
+  "locations": [],
+  "links": []
+}

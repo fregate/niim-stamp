@@ -1,0 +1,23 @@
+{
+  "id": "unk_4274a5ebd2007a43",
+  "revision": 2,
+  "question": "Как устроены BLE и команды печати?",
+  "severity": "high",
+  "domain": "general",
+  "status": "resolved",
+  "probes": [
+    "Разобрать libjcPrinterSdk и сверить с пакетами"
+  ],
+  "evidence_for": [
+    "ev_9a0a5c651a1022788c73eb55f495efee4c1963e4e8863ab514b20762d490c7e0",
+    "ev_c6a481a03c30c96ee606e23cd01dccf0f8f17a2fe6b7380f1fe2ae80b4cb71c9",
+    "ev_531efe6aaa7c2da05ae6a059eab02523adb592e60b49d00573e8bdbb41595280",
+    "ev_9f773b2168f3f4794449a4be32c39f4625b226afb0d8ed8dd34e516507287501",
+    "ev_8658d7934c8c3f6fab3c9e50e96a1844d65498dd9623e3b1635f708193ecbe5a",
+    "ev_c8d5a133456a8c8fe7f71e1817288c220097e54a86f93c2c55058fdbfb2a0aea",
+    "ev_fa952585732766142aab9771a24d2ec3dcb7b13fb30d24528883466183b2fe19",
+    "ev_94be23c2ae295dd513d120912a6f2a08866b97922aa460968b74f13a3689df77"
+  ],
+  "evidence_against": [],
+  "resolution": "Установлены UUID, структура пакетов и команды монохромной печати. Проверка конкретной модели отдельно."
+}

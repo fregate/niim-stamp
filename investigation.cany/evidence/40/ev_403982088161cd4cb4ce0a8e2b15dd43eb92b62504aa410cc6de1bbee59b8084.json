@@ -1,0 +1,106 @@
+{
+  "id": "ev_403982088161cd4cb4ce0a8e2b15dd43eb92b62504aa410cc6de1bbee59b8084",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "c4190bc04b880917440e1c948b894b2778a41ebea4254a953988c2c061fdb53c",
+    "name": "App"
+  },
+  "operation": "core_target_triage",
+  "params": {
+    "path": null
+  },
+  "result": {
+    "architecture": "arm64",
+    "bits": 64,
+    "dotnet_arch": null,
+    "entry_point": null,
+    "flutter": {
+      "confidence": "observed",
+      "dart_code": null,
+      "evidence": "Dart snapshot symbols",
+      "files": []
+    },
+    "format": "mach-o",
+    "format_name": "Mach-O (macOS, iOS)",
+    "kind": "shared-library",
+    "libraries": [
+      "/usr/lib/libSystem.B.dylib"
+    ],
+    "next_steps": [
+      {
+        "args": {
+          "path": "/Applications/NIIMBOT 2.app"
+        },
+        "tool": "app_folder_explain",
+        "why": "pass the absolute path of the install folder or macOS app bundle to inspect its Flutter engine and assets"
+      },
+      {
+        "tool": "core_overview_show",
+        "why": "a one-page summary: sections, imports, counts"
+      },
+      {
+        "tool": "native_functions_list",
+        "why": "every function we found"
+      },
+      {
+        "tool": "native_strings_find",
+        "why": "find text the program shows or uses"
+      },
+      {
+        "tool": "native_function_study",
+        "why": "a full dossier on one function (start with main or the entry point)"
+      },
+      {
+        "tool": "core_feature_find",
+        "why": "follow a word you see in the app to the code behind it"
+      },
+      {
+        "tool": "apple_objc_classes_list",
+        "why": "Objective-C classes and their methods"
+      },
+      {
+        "tool": "apple_macho_show",
+        "why": "load commands, linked libraries, code signature"
+      }
+    ],
+    "operating_system": "Mac",
+    "plain_english": "App is a library (code other programs load) for Mac, built for arm64 (64-bit). It looks like it was made with Flutter (Dart AOT snapshot). A Flutter app keeps its own code as compiled Dart (a Dart AOT snapshot) in a separate file, usually Contents/Frameworks/App.framework/App.",
+    "recommended_toolsets": [
+      "core",
+      "native",
+      "formats",
+      "apple"
+    ],
+    "stripped": false,
+    "symbol_table_stripped": false,
+    "toolchain_hints": [
+      {
+        "category": "framework",
+        "evidence": "Dart snapshot symbols",
+        "id": "flutter",
+        "label": "Flutter (Dart AOT snapshot)",
+        "strength": "strong"
+      }
+    ]
+  },
+  "summary": "App is a library (code other programs load) for Mac, built for arm64 (64-bit). It looks like it was made with Flutter (Dart AOT snapshot). A Flutter app keeps its own code as compiled Dart (a Dart AOT snapshot) in a separate file, usually Contents/Frameworks/App.framework/App.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "heuristic_hints",
+      "message": "toolchain and packer hints come from markers that can be faked or borrowed"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [],
+  "links": []
+}

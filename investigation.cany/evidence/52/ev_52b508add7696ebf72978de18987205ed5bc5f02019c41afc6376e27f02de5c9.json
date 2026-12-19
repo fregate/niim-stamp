@@ -1,0 +1,105 @@
+{
+  "id": "ev_52b508add7696ebf72978de18987205ed5bc5f02019c41afc6376e27f02de5c9",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "35145ee9a5e73e2e9498e101a9699474de9f93896942bab2c414050c38cf646d",
+    "name": "libjcPrinterSdk.dylib"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0xb52a0"
+  },
+  "result": {
+    "calls": [
+      "__ZN12cPrinter_New13jcSendCommandENSt3__16vectorIhNS0_9allocatorIhEEEERNS1_IS4_NS2_IS4_EEEEii",
+      "__ZN6google10LogMessage6streamEv@stub",
+      "__ZN6google10LogMessageC1EPKci@stub",
+      "__ZN6google10LogMessageD1Ev@stub",
+      "__ZNKSt3__16locale9use_facetERNS0_2idE@stub",
+      "__ZNKSt3__16vectorIdNS_9allocatorIdEEE20__throw_length_errorB8ne190102Ev",
+      "__ZNKSt3__18ios_base6getlocEv@stub",
+      "__ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE3putEc@stub",
+      "__ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE5flushEv@stub",
+      "__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m",
+      "__ZNSt3__16localeD1Ev@stub",
+      "__ZdlPv@stub",
+      "__Znwm@stub",
+      "_calloc@stub",
+      "_free@stub",
+      "_memcpy@stub",
+      "x8",
+      "x9"
+    ],
+    "deep_engine_unavailable": {
+      "engine": "ghidra",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: this Ghidra has no decompiler program for this computer, which its public downloads leave out on macOS. Build it once by running `./gradlew buildNatives` in /Users/a/Library/Application Support/craft-anything/engines/ghidra/ghidra_12.2_PUBLIC/support/gradle).",
+      "reason": "open_failed",
+      "requested": true
+    },
+    "engine": "clean-room lifter (Deep mode fallback: Ghidra couldn't open this program)",
+    "entry": "0xb52a0",
+    "function": "__ZN10cPrinterV317jcSetPrintAllTimeEv",
+    "gotos": 22,
+    "inline_asm": 4,
+    "pseudo_code": "int64_t __ZN10cPrinterV317jcSetPrintAllTimeEv(int64_t x0)\n{\n    ((uint64_t*)(sp + 0xb0))[0] = x28; ((uint64_t*)(sp + 0xb0))[1] = x27;\n    ((uint64_t*)(sp + 0xc0))[0] = x26; ((uint64_t*)(sp + 0xc0))[1] = x25;\n    ((uint64_t*)(sp + 0xd0))[0] = x24; ((uint64_t*)(sp + 0xd0))[1] = x23;\n    ((uint64_t*)(sp + 0xe0))[0] = x22; ((uint64_t*)(sp + 0xe0))[1] = x21;\n    ((uint64_t*)(sp + 0xf0))[0] = x20; ((uint64_t*)(sp + 0xf0))[1] = x19;\n    ((uint64_t*)(sp + 0x100))[0] = x29; ((uint64_t*)(sp + 0x100))[1] = x30;\n    x20 = x0;\n    __ZN6google10LogMessageC1EPKci@stub(sp + 0x80, \"/Users/niimbot/Desktop/pcSdk2026/pc-sdk/sdk_pc/src/printer/cPrinterV3.cpp\", 0xda);\n    __ZN6google10LogMessage6streamEv@stub(sp + 0x80);\n    __ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(x0, \"[INFO]:\", 7);\n    x1 += 0x9fd;\n    __ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(x0, x1, 9);\n    __ZN6google10LogMessageD1Ev@stub(sp + 0x80);\n    w8 = 0x201;\n    var_62 = w8;\n    w8 = *(uint16_t*)(x20 + 0x3cc);\n    __asm(\"rev w8, w8\");\n    __asm(\"lsr w8, w8, #0x10\");\n    var_64 = w8;\n    ((uint64_t*)(sp + 0x80))[0] = xzr; ((uint64_t*)(sp + 0x80))[1] = xzr;\n    stack_90 = xzr;\n    x8 = *(void*)(x20);\n    x9 = *(void*)(x8 + 0x218);\n    x8 = sp + 0x68;\n    (*x9)(x20, x29 - 0x62, x29 - 0x64, 2);\n    w23 = 0;\n    x19 = stack_68[0]; x24 = stack_68[1];\n    x22 = x24 - x19;\n    x25 = \"总开始超时\";\n    while (true) {\n        x0 = _calloc@stub(1, 0x200);\n        x21 = x0;\n        ((uint64_t*)(sp + 0x58))[0] = xzr; ((uint64_t*)(sp + 0x58))[1] = xzr;\n        stack_50 = xzr;\n        if (x24 == x19) {\nlabel_b53cc:\n            x0 = __ZN12cPrinter_New13jcSendCommandENSt3__16vectorIhNS0_9allocatorIhEEEERNS1_IS4_NS2_IS4_EEEEii(x20, sp + 0x50, sp + 0x80, 0x100, 2);\n            x27 = x0;\n            x0 = stack_50;\n            if (x0 != 0) {\n                stack_58 = x0;\n                __ZdlPv@stub();\n            }\n            if (w27 > 1) {\n                if (w27 != 2) {\n                    goto label_b55f4;\n                } else {\n                    __ZN6google10LogMessageC1EPKci@stub(sp + 0x68, \"/Users/niimbot/Desktop/pcSdk2026/pc-sdk/sdk_pc/src/printer/cPrinterV3.cpp\", 0xf7);\n                    __ZN6google10LogMessage6streamEv@stub(sp + 0x68);\n                    __ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(x0, \"[INFO]:\", 7);\n                    x0 = __ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(x0, x25, 15);\n                    x27 = x0;\n                    x8 = *(void*)(x0);\n                    x9 = *(void*)(x8 - 0x18);\n                    x8 = x29 - 0x60;\n                    x0 += x9;\n                    __ZNKSt3__18ios_base6getlocEv@stub();\n                    x0 = __ZNKSt3__16locale9use_facetERNS0_2idE@stub(x29 - 0x60, x26);\n                    x8 = *(void*)(x0);\n                    x8 = *(void*)(x8 + 0x38);\n                    x0 = (*x8)(x0, 10);\n                    x28 = x0;\n                    __ZNSt3__16localeD1Ev@stub(x29 - 0x60);\n                    __ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE3putEc@stub(x27, x28);\n                    __ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE5flushEv@stub(x27);\n                    __ZN6google10LogMessageD1Ev@stub(sp + 0x68);\n                    _free@stub(x21);\nlabel_b5378:\n                    w23 += 1;\n                    if (w23 == 5) {\n                        goto label_b5514;\n                    } else {\n                        continue;\n                    }\n                }\n            } else {\n                if (w27 != 0) {\n                    goto label_b55e8;\n                } else {\n                    x8 = stack_80[0]; x9 = stack_80[1];\n                    x9 -= x8;\n                    if (x9 == 0) {\n                        goto label_b5378;\n                    } else {\n                        __asm(\"asr x9, x9, #0x3\");\n                        x10 = -0x5555555555555555;\n                        x9 *= x10;\n                        __asm(\"csinc x9, x9, xzr, hi\");\n                        x8 += 8;\n                        while (true) {\n                            x1 = *(void*)(x8 - 8);\n                            w10 = *(uint8_t*)(x1 + 2);\n                            if (w10 == 2) {\n                                goto label_b54e4;\n                            } else {\n                                x8 += 0x18;\n                                x9 -= 1;\n                                if (x9 == 0) break;\n                                continue;\n                            }\n                        }\n                        goto label_b5378;\n                    }\n                }\n            }\n        } else {\n            if (((x22 >> 63) & 1) != 0) {\n                goto label_b589c;\n            } else {\n                x0 = __Znwm@stub(x22);\n                ((uint64_t*)(sp + 0x50))[0] = x0; ((uint64_t*)(sp + 0x50))[1] = x0;\n                x27 = x0 + x22;\n                stack_60 = x27;\n                _memcpy@stub(x0, x19, x22);\n                stack_58 = x27;\n                goto label_b53cc;\n            }\n        }\n    }\nlabel_b5674:\n    __ZN6google10LogMessageC1EPKci@stub(sp + 0x68, \"/Users/niimbot/Desktop/pcSdk2026/pc-sdk/sdk_pc/src/printer/cPrinterV3.cpp\", 0x10c);\n    __ZN6google10LogMessage6streamEv@stub(sp + 0x68);\n    __ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(x0, \"[INFO]:\", 7);\n    x0 = __ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(x0, \"总开始拒绝\", 15);\n    x22 = x0;\n    x8 = *(void*)(x0);\n    x9 = *(void*)(x8 - 0x18);\n    x8 = x29 - 0x60;\n    x0 += x9;\n    __ZNKSt3__18ios_base6getlocEv@stub();\n    x0 = __ZNKSt3__16locale9use_facetERNS0_2idE@stub(x29 - 0x60);\n    x8 = *(void*)(x0);\n    x8 = *(void*)(x8 + 0x38);\n    x0 = (*x8)(x0, 10);\n    x23 = x0;\n    __ZNSt3__16localeD1Ev@stub(x29 - 0x60);\n    __ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE3putEc@stub(x22, x23);\n    __ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE5flushEv@stub(x22);\n    __ZN6google10LogMessageD1Ev@stub(sp + 0x68);\n    _free@stub(x21);\n    w8 = 13;\n    stack_37 = w8;\n    x8 = \"print\";\n    x9 = *(uint64_t*)0x1fca36;\n    stack_20 = x9;\n    x8 = *(uint64_t*)0x1fca3b;\n    stack_25 = x8;\n    stack_2d = wzr;\n    x8 = *(void*)(x20);\n    x8 = *(void*)(x8 + 0x130);\n    (*x8)(x20, 0, 9, sp + 0x20);\n    w8 = (uint32_t)*(int8_t*)(sp + 0x37);\n    if (((w8 >> 31) & 1) != 0) {\n        __ZdlPv@stub(stack_20);\n    }\nlabel_b5768:\n    w20 = 0;\n    x21 = stack_80;\n    if (x21 != 0) {\nlabel_b5774:\n        x8 = stack_88;\n        x0 = x21;\n        if (x8 != x21) {\n            x22 = x8;\n            while (true) {\nlabel_b5798:\n                x0 = *(void*)(x22 - 0x18);\n                if (x0 != 0) {\n                    *(void*)(x8 - 16) = x0;\n                    __ZdlPv@stub();\n                }\n            }\nlabel_b57ac:\n            x0 = stack_80;\n        }\n        stack_88 = x21;\n        __ZdlPv@stub();\n    }\nlabel_b57b8:\n    if (x19 != 0) {\n        __ZdlPv@stub(x19);\n    }\n    x0 = x20;\n    x20 = stack_f0[0]; x19 = stack_f0[1];\n    x22 = stack_e0[0]; x21 = stack_e0[1];\n    x24 = stack_d0[0]; x23 = stack_d0[1];\n    x26 = stack_c0[0]; x25 = stack_c0[1];\n    x28 = stack_b0[0]; x27 = stack_b0[1];\n    return x0;\nlabel_b54e4:\n    x8 = *(void*)(x8);\n    _memcpy@stub(x21, x1, x8 - x1);\n    w8 = *(uint8_t*)(x21 + 2);\n    if (w8 != 2) {\n        goto label_b5378;\n    } else {\n        w8 = *(uint8_t*)(x21 + 4);\n        if (w8 == 1) {\n            __ZN6google10LogMessageC1EPKci@stub(sp + 0x68, \"/Users/niimbot/Desktop/pcSdk2026/pc-sdk/sdk_pc/src/printer/cPrinterV3.cpp\", 0x113);\n            __ZN6google10LogMessage6streamEv@stub(sp + 0x68);\n            __ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(x0, \"[INFO]:\", 7);\n            x0 = __ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(x0, \"总开始允许\", 15);\n            x20 = x0;\n            x8 = *(void*)(x0);\n            x9 = *(void*)(x8 - 0x18);\n            x8 = x29 - 0x60;\n            x0 += x9;\n            __ZNKSt3__18ios_base6getlocEv@stub();\n            x0 = __ZNKSt3__16locale9use_facetERNS0_2idE@stub(x29 - 0x60);\n            x8 = *(void*)(x0);\n            x8 = *(void*)(x8 + 0x38);\n            x0 = (*x8)(x0, 10);\n            x22 = x0;\n            __ZNSt3__16localeD1Ev@stub(x29 - 0x60);\n            __ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE3putEc@stub(x20, x22);\n            __ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE5flushEv@stub(x20);\n            __ZN6google10LogMessageD1Ev@stub(sp + 0x68);\n            _free@stub(x21);\n            w20 = 1;\n            x21 = stack_80;\n            if (x21 != 0) {\n                goto label_b5774;\n            } else {\n            }\n            goto label_b57b8;\n        } else {\n            if (w8 != 0) {\n                goto label_b5378;\n            } else {\n                goto label_b5510;\n            }\n        }\n    }\nlabel_b5514:\n    x0 = __Znwm@stub(0x20);\n    stack_8 = x0;\n    0 = *(uint64_t*)0x2011d0;\n    stack_10 = 0;\n    x8 = \"printer command \";\n    0 = *(uint64_t*)0x1fb65b;\n    *(void*)(x0) = 0;\n    x8 = *(uint64_t*)0x1fb66b;\n    *(void*)(x0 + 16) = x8;\n    *(void*)(x0 + 0x18) = wzr;\n    x8 = *(void*)(x20);\n    x8 = *(void*)(x8 + 0x130);\n    (*x8)(x20, 0, 0x16, sp + 8);\n    w8 = (uint32_t)*(int8_t*)(sp + 0x1f);\n    if (((w8 >> 31) & 1) != 0) {\n        __ZdlPv@stub(stack_8);\n    }\n    x0 = __ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m(x0, \"error:jcSetPrintAllTime timeout!\", 0x20);\n    x20 = x0;\n    x8 = *(void*)(x0);\n    x9 = *(void*)(x8 - 0x18);\n    x8 = sp + 0x68;\n    x0 += x9;\n    __ZNKSt3__18ios_base6getlocEv@stub();\n    x0 = __ZNKSt3__16locale9use_facetERNS0_2idE@stub(sp + 0x68);\n    x8 = *(void*)(x0);\n    x8 = *(void*)(x8 + 0x38);\n    x0 = (*x8)(x0, 10);\n    x21 = x0;\n    __ZNSt3__16localeD1Ev@stub(sp + 0x68);\n    __ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE3putEc@stub(x20, x21);\n    __ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE5flushEv@stub(x20);\n    goto label_b5768;\nlabel_b55e8:\n    if (w27 == 1) {\nlabel_b565c:\n        _free@stub(x21);\n        w20 = 0;\n        x21 = stack_80;\n        if (x21 != 0) {\n            goto label_b5774;\n        } else {\n        }\n    } else {\n        goto label_b5674;\n    }\n    goto label_b57b8;\nlabel_b55f4:\n    if (w27 != 4) {\n        goto label_b5674;\n    } else {\n        x0 = __Znwm@stub(0x20);\n        stack_38 = x0;\n        0 = *(uint64_t*)0x201210;\n        stack_40 = 0;\n        x8 = \"printer com\";\n        0 = *(uint64_t*)0x1fb782;\n        *(void*)(x0) = 0;\n        0 = *(uint64_t*)0x1fb78d;\n        *(void*)(x0 + 11) = 0;\n        *(void*)(x0 + 0x1b) = wzr;\n        x8 = *(void*)(x20);\n        x8 = *(void*)(x8 + 0x130);\n        (*x8)(x20, 0, 0x17, sp + 0x38);\n        w8 = (uint32_t)*(int8_t*)(sp + 0x4f);\n        if (((w8 >> 31) & 1) != 0) {\n            __ZdlPv@stub(stack_38);\n        }\n        goto label_b565c;\n    }\n    goto label_b57b8;\n    x8 = x22;\n    if (x22 != x21) {\n        goto label_b5798;\n    }\n    goto label_b57ac;\nlabel_b589c:\n    __ZNKSt3__16vectorIdNS_9allocatorIdEEE20__throw_length_errorB8ne190102Ev(sp + 0x50);\n    __debugbreak();\n}\n",
+    "signature": "int64_t __ZN10cPrinterV317jcSetPrintAllTimeEv(int64_t x0)",
+    "strings": [
+      "/Users/niimbot/Desktop/pcSdk2026/pc-sdk/sdk_pc/src/printer/cPrinterV3.cpp",
+      "[INFO]:",
+      "总开始超时",
+      "printer command ",
+      "error:jcSetPrintAllTime timeout!",
+      "printer com",
+      "总开始拒绝",
+      "print",
+      "总开始允许"
+    ],
+    "structured": false
+  },
+  "summary": "Pseudo-C for __ZN10cPrinterV317jcSetPrintAllTimeEv (316 lines, partly unstructured). Deep mode was on but Ghidra wasn't used (Ghidra couldn't open this program), so this is the built-in decompiler's answer.",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "register_level",
+      "message": "variables are machine registers and stack slots; types are not recovered"
+    },
+    {
+      "code": "calling_convention_assumed",
+      "message": "call arguments follow the usual arm64 convention and may be wrong for unusual functions"
+    },
+    {
+      "code": "conditions_from_flags",
+      "message": "branch conditions are rebuilt from the last compare and may be approximate"
+    },
+    {
+      "code": "unstructured_flow",
+      "message": "22 gotos remain where the control flow isn't a simple if/loop"
+    },
+    {
+      "code": "inline_asm",
+      "message": "4 instructions have no C rule and are shown as __asm(...)"
+    },
+    {
+      "code": "deep_engine_unavailable",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: this Ghidra has no decompiler program for this computer, which its public downloads leave out on macOS. Build it once by running `./gradlew buildNatives` in /Users/a/Library/Application Support/craft-anything/engines/ghidra/ghidra_12.2_PUBLIC/support/gradle). So this came from the built-in decompiler, which is less exact."
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0xb52a0"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}
